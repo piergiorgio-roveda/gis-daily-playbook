@@ -1,0 +1,60 @@
+# gis-daily-playbook
+
+Practical plays for everyday GIS work: data, maps, plans, deliveries.
+
+Each play starts from a real problem and gives you the steps, a snippet
+and a way to check the result. Follow it by hand or with your agent:
+Claude Code, Codex, Kimi Code.
+
+## Nothing to install
+
+No plugins, no hooks, no scripts that run on their own. Code lives inside
+the Markdown files.
+
+**Read a snippet before anyone runs it.** An agent that reads a play may also
+run the code it finds there. Read the snippet yourself first, then tell your
+agent what it may do.
+
+## How to use a play
+
+1. Pick the play that matches your problem.
+2. Read it to the end, including "What can go wrong".
+3. Copy only what you need into your own project.
+4. Follow "How to check" and compare the result.
+
+## What is in a play
+
+| Section | What it gives you |
+|---|---|
+| Problem | What goes wrong in real work, and what it costs |
+| When you need it | The signs that this is the right play |
+| Steps | What to do, in order, by hand or with an agent |
+| Snippet | Short code, with what it reads, writes or deletes |
+| What can go wrong | The real mistakes, and what to do about them |
+| How to check | A check that does not depend on the snippet |
+| Tested with | Tools, open data and date of the test |
+
+Each play has a version number. It goes up by one at every published change.
+
+## Plays
+
+**Plan**
+
+- [A plan your agent can resume tomorrow](plays/a-plan-your-agent-can-resume-tomorrow.md)
+
+**Check**
+
+- [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md)
+
+**Use GitHub safely**
+
+- [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md)
+
+## Who writes this
+
+Piergiorgio Roveda, urban planner and GIS developer. More at
+[cityplanner.biz](https://cityplanner.biz).
+
+## License
+
+Text: CC BY 4.0. Code snippets: MIT.
