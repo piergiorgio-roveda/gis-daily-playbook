@@ -5,6 +5,23 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-26: The join runs, but some records stay empty
+
+**In one line:** The code 06 becomes 6, and California disappears from the map. The join gives no error: 7 records of 51 are empty.
+
+1. **The problem.** You join a table to a layer with a code. Most records have their data, so the join looks right.
+   But the codes that start with zero are empty, because a program has read them as numbers.
+2. **What we did not expect.** To bring the zeros back can be worse than to lose them.
+   Our first draft said that a correction was safe when it was not: it gave the data of the area `01` to the area `1`.
+   A separate reader, an agent that did not know the play, found it.
+3. **The result.** The play finds the codes that changed, and says if you can add the zeros safely.
+   If you cannot, it gives the reason and tells you to stop.
+   Now each test is compared with a real join of QGIS.
+4. **Still open.** Spreadsheets were not tested, and many zeros are lost there. We tested the functions of QGIS, not its windows.
+
+**Links:** [play](plays/the-join-runs-but-some-records-stay-empty.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/5).
+
 ## 2026-12-25: The area looks right, but it is almost double
 
 **In one line:** In the CRS of web maps Italy measures 562,074 km². On the Earth it is 301,387. QGIS gives no error, so check how an area was calculated.

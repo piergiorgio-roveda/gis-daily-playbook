@@ -15,6 +15,9 @@ started from [issue 3](https://github.com/piergiorgio-roveda/gis-daily-playbook/
 
 ## Now
 
+**More plays from public issues.** Each new play starts from a problem that someone has described in an issue. It can be your problem.
+The first play of this step is about [codes that lose their first zeros](plays/the-join-runs-but-some-records-stay-empty.md), from [issue 5](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/5).
+
 **Pages that follow the collection.** When a play changes here, its English and Italian pages on cityplanner.biz change too.
 
 ## Next
@@ -25,7 +28,6 @@ started from [issue 3](https://github.com/piergiorgio-roveda/gis-daily-playbook/
 
 An idea becomes a step only after an issue and a decision.
 
-- Codes that lose their first zeros: why a join loses records, and how to find them.
 - Keep the workshop out of the product: how to separate a public repo from the private notes behind it.
 
 Your idea is missing? [Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose).
