@@ -40,7 +40,7 @@ Open an issue first, also for a small correction. A pull request without an issu
 
 Claude, an AI agent, writes many of the issues, comments and changes here, from Piergiorgio's account.
 Each issue, comment and pull request written by Claude says so in its last line.
-Piergiorgio reads them before they are sent, and decides what goes into the collection.
+Piergiorgio reads every issue and every answer before it is sent, and decides what goes into the collection.
 
 ## License
 
