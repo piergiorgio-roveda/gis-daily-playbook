@@ -5,6 +5,23 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-25: The area looks right, but it is almost double
+
+**In one line:** In the CRS of web maps Italy measures 562,074 km². On the Earth it is 301,387. QGIS gives no error, so check how an area was calculated.
+
+1. **The problem.** You calculate the area of a layer and use it for a density or a cost. The number looks credible.
+   But the layer comes from a web map, where areas grow with the distance from the equator.
+2. **What we did not expect.** The right function can give a wrong area too.
+   In a project without an ellipsoid, `$area` made Italy 1.36 times larger, with no error.
+   Our first draft had errors as well. It said that every area was right even when the layer was empty.
+   A separate reader, an agent that did not know the play, found it.
+3. **The result.** The play finds the wrong areas in a table and says which method gave them.
+   Then it explains how to calculate them again, and how to check the new numbers with another program.
+4. **Still open.** We tested the functions of QGIS, not its windows. Nobody has tried it on Linux or macOS.
+
+**Links:** [play](plays/the-area-looks-right-but-it-is-almost-double.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/3).
+
 ## 2026-12-25: The row count is right, the geometry is wrong
 
 **In one line:** 240 records before, 240 after, and every shape on the wrong record. A count does not see it. A comparison by key does.
