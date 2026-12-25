@@ -45,6 +45,7 @@ Each play has a version number. It goes up by one at every published change.
 **Check**
 
 - [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md)
+- [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md)
 
 **Use GitHub safely**
 
