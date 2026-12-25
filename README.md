@@ -50,6 +50,16 @@ Each play has a version number. It goes up by one at every published change.
 
 - [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md)
 
+## Take part
+
+Do you have a GIS problem that comes back every week? Did a play not work for you?
+[Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose) and describe it.
+
+Issues and comments are public. Do not write client names, passwords or real client data.
+How the work goes from an issue to a play is in [CONTRIBUTING.md](CONTRIBUTING.md).
+What comes next is in [ROADMAP.md](ROADMAP.md).
+How the finished steps went is in [STORYBOARD.md](STORYBOARD.md).
+
 ## Who writes this
 
 Piergiorgio Roveda, urban planner and GIS developer. More at
