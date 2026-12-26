@@ -5,6 +5,23 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-26: The Shapefile export runs, but the table changed
+
+**In one line:** You export population_2020 and population_2021, and you get population and populati_1. The export gives no error, and the years are gone.
+
+1. **The problem.** Someone asks for a Shapefile. You export the layer, and the file looks right.
+   But its table has old limits: names, texts, dates and long codes change, and nobody tells you.
+2. **What we did not expect.** We made two mistakes on the way.
+   The first text of our issue said that decimals are cut. It was an effect of our test layer, and we corrected it in public.
+   Then our first draft said "0 changes expected" while whole records were lost.
+   A separate reader, an agent that did not know the play, found it.
+3. **The result.** The play says what will change before the export, and compares every value after it.
+   It names the records that did not arrive.
+4. **Still open.** We tested QGIS and GDAL, not the other programs that open a Shapefile.
+
+**Links:** [play](plays/the-shapefile-export-runs-but-the-table-changed.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/7).
+
 ## 2026-12-26: The join runs, but some records stay empty
 
 **In one line:** The code 06 becomes 6, and California disappears from the map. The join gives no error: 7 records of 51 are empty.
