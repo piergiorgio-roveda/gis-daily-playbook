@@ -2,7 +2,7 @@
 title: "The join runs, but some records stay empty"
 description: "Find the codes that lost their first zeros, see if you can bring them back safely, and check the join with the totals."
 slug: the-join-runs-but-some-records-stay-empty
-version: 1
+version: 2
 ---
 
 # The join runs, but some records stay empty
@@ -182,4 +182,5 @@ A separate reader, an agent that did not know the play, followed a first draft o
 - Tools: QGIS 3.44.10 and QGIS 4.2.3, GDAL 3.12.4, pandas 3.0, on Windows 11
 - Data: the `states_provinces` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain. The state codes are the last two characters of its field `fips`. The values in the tables were invented
 - Date: 2026-12-26
+- Extracts of the tests, with the ones that failed: [how we tested](../trials/the-join-runs-but-some-records-stay-empty.md)
 - Not tested: Linux and macOS, spreadsheets, tables on a database server. The snippet and the expressions ran in the Python of QGIS, not in its windows. The names of tools and options were not checked there
