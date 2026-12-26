@@ -6,6 +6,22 @@ Each play starts from a real problem and gives you the steps, a snippet
 and a way to check the result. Follow it by hand or with your agent:
 Claude Code, Codex, Kimi Code.
 
+## When it helps
+
+Many GIS errors give no warning. The work looks finished, and the person
+who receives it finds the problem. These plays help you find it first.
+
+| You have just... | Ask yourself | Play |
+|---|---|---|
+| converted or reprojected a layer | Is each shape still on the right record? | [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md) |
+| joined a table to a layer | Why are some records empty? | [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md) |
+| exported to a Shapefile | Did the table change? | [The Shapefile export runs, but the table changed](plays/the-shapefile-export-runs-but-the-table-changed.md) |
+| calculated areas or densities | Is this number real? | [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md) |
+| decided to publish a project | Is there a password inside? | [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md) |
+| stopped work with an agent | Will it know where to start tomorrow? | [A plan your agent can resume tomorrow](plays/a-plan-your-agent-can-resume-tomorrow.md) |
+
+The collection is small and grows one problem at a time.
+
 ## Nothing to install
 
 No plugins, no hooks, no scripts that run on their own. Code lives inside
@@ -35,22 +51,6 @@ agent what it may do.
 | Tested with | Tools, open data and date of the test |
 
 Each play has a version number. It goes up by one at every published change.
-
-## Plays
-
-**Plan**
-
-- [A plan your agent can resume tomorrow](plays/a-plan-your-agent-can-resume-tomorrow.md)
-
-**Check**
-
-- [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md)
-- [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md)
-- [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md)
-
-**Use GitHub safely**
-
-- [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md)
 
 ## Take part
 
