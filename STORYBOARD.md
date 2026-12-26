@@ -5,6 +5,22 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-26: The hospitals of Europe, and the ones that are missing
+
+**In one line:** The file has the hospitals of 31 countries. Germany is not there, and in Sweden the names stop at the letter D. Nothing in the layer tells you.
+
+1. **The problem.** Eurostat publishes the hospitals of Europe in one file. You draw the map and count, with no error.
+   But each country sends different data, and some data are missing.
+2. **What we did not expect.** Our draft said that Sweden has 200 hospitals. The number looked possible.
+   A second reader, an agent that did not know the card, saw that all the names start with A, B, C or D. In the edition 2023 they go from A to Ö.
+3. **The result.** The first card for Europe. It says which countries and records are missing, how to leave out what is not a hospital,
+   and that the license is not clear for most countries.
+4. **Still open.** We do not know why the records of Sweden are missing. We did not read the license of each country at its source.
+
+**Links:** [card](geodata/europe/eurostat-healthcare-services.md),
+[how we checked](trials/geodata-healthcare-services.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/17).
+
 ## 2026-12-26: Open geodata, one card for each dataset
 
 **In one line:** The file has a field for the height, but only 8% of the buildings have a value. The new cards say it before you download.
