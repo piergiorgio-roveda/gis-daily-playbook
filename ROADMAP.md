@@ -10,7 +10,8 @@ No step is open. The next one can start from your problem: [open an issue](https
 ## Done
 
 **More plays from public issues.** [Codes that lose their first zeros](plays/the-join-runs-but-some-records-stay-empty.md), from [issue 5](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/5),
-and [tables that change in a Shapefile export](plays/the-shapefile-export-runs-but-the-table-changed.md), from [issue 7](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/7).
+[tables that change in a Shapefile export](plays/the-shapefile-export-runs-but-the-table-changed.md), from [issue 7](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/7),
+and [a layer that is 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md), from [issue 13](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/13).
 
 **News on Telegram and LinkedIn.** A short message says what is new, with the problem and the link. The channel is [Gistipster](https://t.me/geodashboard).
 
@@ -29,7 +30,6 @@ started from [issue 3](https://github.com/piergiorgio-roveda/gis-daily-playbook/
 An idea becomes a step only after an issue and a decision.
 
 - Names with strange characters: why `Västerbotten` becomes `VÃ¤sterbotten`, and how to bring it back.
-- A layer that is 200 metres away: how to find the right CRS when the label is wrong.
 - Keep the workshop out of the product: how to separate a public repo from the private notes behind it.
 
 Your idea is missing? [Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose).

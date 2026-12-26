@@ -5,6 +5,22 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-26: The layer is in the right city, but 200 metres away
+
+**In one line:** The layer opens in the right city, but the cathedral of Milan is 215 metres from its place. The shapes are right, and the label of the CRS is wrong.
+
+1. **The problem.** A layer from an old project opens without an error, a few streets away from its place.
+   Someone moves it by hand or reprojects it, and the error stays.
+2. **What we did not expect.** A turned layer looks like an old CRS.
+   Our first draft advised a new label for a layer that no label can correct.
+   Then a separate reader found that the computer treats a CRS without a formula as if it were WGS 84, and says nothing.
+3. **The result.** You take three points, and the play tests every CRS used in that place. It says when the points do not agree, and what it could not test.
+4. **Still open.** A layer moved by hand by the same distance gives the same answer. Only its documents can tell. We did not have a real old layer to try.
+
+**Links:** [play](plays/the-layer-is-in-the-right-city-but-200-metres-away.md),
+[how we tested](trials/the-layer-is-in-the-right-city-but-200-metres-away.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/13).
+
 ## 2026-12-26: The Shapefile export runs, but the table changed
 
 **In one line:** You export population_2020 and population_2021, and you get population and populati_1. The export gives no error, and the years are gone.
