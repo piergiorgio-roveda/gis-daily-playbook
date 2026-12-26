@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-26: One point for each address, and some addresses disappear
+
+**In one line:** We kept one point for each street and number of the French health services, and more than 900 places left the map. There was no error.
+
+1. **The problem.** A layer has many points with the same address, and you want one of them on the map.
+   But two cities can have the same street, and many records have no house number.
+2. **What we did not expect.** Our first draft made one town of two towns with the same name, 938 km apart. Its check used the same fields, so it said that all was right.
+   A separate reader, an agent that did not know the play, found it.
+3. **The result.** Two filters for the layer, one for the points to show and one for the hidden ones. A point far from the shown one stays on the map. No record is deleted.
+4. **Still open.** Villages without street names keep all their points. `Main St` and `Main Street` are still two addresses.
+
+**Links:** [play](plays/one-point-for-each-address-and-some-addresses-disappear.md),
+[how we tested](trials/one-point-for-each-address-and-some-addresses-disappear.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/19).
+
 ## 2026-12-26: The hospitals of Europe, and the ones that are missing
 
 **In one line:** The file has the hospitals of 31 countries. Germany is not there, and in Sweden the names stop at the letter D. Nothing in the layer tells you.

@@ -14,7 +14,8 @@ The first one for Europe, on [healthcare services](geodata/europe/eurostat-healt
 
 **More plays from public issues.** [Codes that lose their first zeros](plays/the-join-runs-but-some-records-stay-empty.md), from [issue 5](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/5),
 [tables that change in a Shapefile export](plays/the-shapefile-export-runs-but-the-table-changed.md), from [issue 7](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/7),
-and [a layer that is 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md), from [issue 13](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/13).
+[a layer that is 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md), from [issue 13](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/13),
+and [one point for each address](plays/one-point-for-each-address-and-some-addresses-disappear.md), from [issue 19](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/19).
 
 **News on Telegram and LinkedIn.** A short message says what is new, with the problem and the link. The channel is [Gistipster](https://t.me/geodashboard).
 

@@ -17,6 +17,7 @@ who receives it finds the problem. These plays help you find it first.
 | joined a table to a layer | Why are some records empty? | [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md) |
 | exported to a Shapefile | Did the table change? | [The Shapefile export runs, but the table changed](plays/the-shapefile-export-runs-but-the-table-changed.md) |
 | received a layer that is near its place, but not on it | Is the label of the CRS wrong? | [The layer is in the right city, but 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md) |
+| hidden the repeated points of a layer | Is every address still on the map? | [One point for each address, and some addresses disappear](plays/one-point-for-each-address-and-some-addresses-disappear.md) |
 | calculated areas or densities | Is this number real? | [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md) |
 | decided to publish a project | Is there a password inside? | [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md) |
 | stopped work with an agent | Will it know where to start tomorrow? | [A plan your agent can resume tomorrow](plays/a-plan-your-agent-can-resume-tomorrow.md) |
