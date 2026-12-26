@@ -1,6 +1,6 @@
 # Take part
 
-You can propose a problem, comment on an open one, or report an error in a play.
+You can propose a problem or a dataset, comment on an open issue, or report an error in a play or in a data card.
 You do not need to write code.
 
 ## Open an issue
