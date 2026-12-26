@@ -2,7 +2,7 @@
 title: "The area looks right, but it is almost double"
 description: "Find the areas that were calculated in the wrong CRS, see which method gave them, and calculate them again."
 slug: the-area-looks-right-but-it-is-almost-double
-version: 1
+version: 2
 ---
 
 # The area looks right, but it is almost double
@@ -162,8 +162,8 @@ It uses another program and another method: a flat area in an equal-area CRS.
 1. Look at the map and choose at least three records: the largest, the smallest, and the one farthest from the equator.
 2. Run this with your file, layer, fields and keys. The last number is in square kilometres:
    `ogrinfo -q -dialect SQLite -sql "SELECT id, km2_ellipsoid, ST_Area(ST_Transform(geom, 6933)) / 1000000 AS km2 FROM parcels WHERE id IN ('A1', 'A2', 'A3')" parcels.gpkg`
-3. If the name of the layer has a hyphen or a space, write it between square brackets: `FROM [my-parcels]`.
-4. In a Shapefile the layer has the name of the file, and the geometry field is `geometry`.
+3. If the name of the layer has a hyphen or a space, write it between single quotes: `FROM 'my-parcels'`. This works with a GeoPackage and with a Shapefile.
+4. In a Shapefile the layer has the name of the file, and the geometry field is `geometry`. A long field name is cut: `km2_ellipsoid` becomes `km2_ellips`.
 5. Compare the two numbers of each record.
 
 **Expected result:** the numbers differ by less than 1%.
@@ -188,9 +188,10 @@ In these layers the area was wrong, and the snippet reported it:
 
 Empty fields, a number with a comma, missing shapes and shapes that are not valid are listed on their own line.
 `ogrinfo` agreed with the new field on 239 countries, without Antarctica: the largest difference was 0.4%. On the wrong field it found the error.
-A separate reader, an agent that did not know the play, followed a first draft on six layers. This version corrects what the reader found.
+A separate reader, an agent that did not know the play, followed a first draft on six layers. The text corrects what the reader found.
+Version 2 corrects the command of "How to check" for names with a hyphen or a space. It was tested again on both formats, with GDAL 3.12.4 and 3.13.3.
 
 - Tools: QGIS 3.44.10 and QGIS 4.2.3, GDAL 3.12.4, on Windows 11
 - Data: the `countries` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain. The parcels are squares drawn for the test
-- Date: 2026-12-25
+- Date: 2026-12-25, and 2026-12-26 for the command of "How to check"
 - Not tested: Linux and macOS, layers on a database server. The snippet and the expressions ran in the Python of QGIS, not in its windows. The names of tools and settings were not checked there
