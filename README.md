@@ -23,6 +23,12 @@ who receives it finds the problem. These plays help you find it first.
 
 The collection is small and grows one problem at a time.
 
+## Open geodata
+
+Do you need data to start from? Each [data card](geodata/README.md) says what is inside an open dataset, before you download it.
+We open the file and count: what is good, what is missing, and which license it has.
+You can look for a card by area or by theme. The data stay with their publisher.
+
 ## Nothing to install
 
 No plugins, no hooks, no scripts that run on their own. Code lives inside

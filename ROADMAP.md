@@ -9,6 +9,8 @@ No step is open. The next one can start from your problem: [open an issue](https
 
 ## Done
 
+**Cards of open geodata.** The [first four](geodata/README.md), for buildings and administrative boundaries, from [issue 15](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/15).
+
 **More plays from public issues.** [Codes that lose their first zeros](plays/the-join-runs-but-some-records-stay-empty.md), from [issue 5](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/5),
 [tables that change in a Shapefile export](plays/the-shapefile-export-runs-but-the-table-changed.md), from [issue 7](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/7),
 and [a layer that is 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md), from [issue 13](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/13).
@@ -30,6 +32,7 @@ started from [issue 3](https://github.com/piergiorgio-roveda/gis-daily-playbook/
 An idea becomes a step only after an issue and a decision.
 
 - Names with strange characters: why `Västerbotten` becomes `VÃ¤sterbotten`, and how to bring it back.
+- More data cards: land use, roads and water, and the first cards for Europe.
 - Keep the workshop out of the product: how to separate a public repo from the private notes behind it.
 
 Your idea is missing? [Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose).

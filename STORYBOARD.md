@@ -5,6 +5,22 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-26: Open geodata, one card for each dataset
+
+**In one line:** The file has a field for the height, but only 8% of the buildings have a value. The new cards say it before you download.
+
+1. **The problem.** You choose a dataset from a page that says the format and the license.
+   You learn what is inside only when the map is half done.
+2. **What we did not expect.** An earlier query of ours for OpenStreetMap had missed some large buildings in the centre of Milan, with no warning.
+   When we compared two sources for these cards, we saw how much: 41% of the built area.
+3. **The result.** Four cards, on buildings and on administrative boundaries. Each one shows what we counted in the file and what to watch for.
+   You can look for them by area or by theme.
+4. **Still open.** The samples of buildings are the centre of one city. We counted the values, and we did not check if they are right.
+
+**Links:** [cards](geodata/README.md),
+[how we checked](trials/geodata-first-cards.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/15).
+
 ## 2026-12-26: The layer is in the right city, but 200 metres away
 
 **In one line:** The layer opens in the right city, but the cathedral of Milan is 215 metres from its place. The shapes are right, and the label of the CRS is wrong.
