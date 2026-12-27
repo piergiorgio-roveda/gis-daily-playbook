@@ -5,6 +5,20 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-27: One small area, and QGIS reads the whole file
+
+**In one line:** Which flood zones touch 55 towns? On the original file QGIS needed 58 minutes. On the part that the question needs, it needed 8 seconds, with the same answer.
+
+1. **The problem.** You have a few places and a file of a whole country. QGIS can read the file again for each place, and you do not know if you must wait or stop.
+2. **What we did not expect.** Our first answer was "create a spatial index". On the real file it changed nothing.
+   One record joins the rivers of the north of Italy in a single shape with 2,756,811 points, and QGIS read all of it for each town.
+3. **The result.** A snippet that tells you the time before you start, and one step that cuts out the part around your places.
+4. **Still open.** The times come from one computer. We did not try network disks or layers on a server.
+
+**Links:** [play](plays/one-small-area-and-qgis-reads-the-whole-file.md),
+[how we tested](trials/one-small-area-and-qgis-reads-the-whole-file.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/23).
+
 ## 2026-12-27: No overlap does not mean no constraint
 
 **In one line:** In 195 towns of one Italian region the layer of frequent floods shows nothing, because nobody had the data. The result in QGIS is zero, as in a town without floods.
