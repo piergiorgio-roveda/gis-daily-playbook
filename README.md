@@ -13,6 +13,7 @@ who receives it finds the problem. These plays help you find it first.
 
 | You have just... | Ask yourself | Play |
 |---|---|---|
+| received a request for a map | Which choices are hidden in it? | [The map is right, but it answers another question](plays/the-map-is-right-but-it-answers-another-question.md) |
 | converted or reprojected a layer | Is each shape still on the right record? | [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md) |
 | joined a table to a layer | Why are some records empty? | [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md) |
 | exported to a Shapefile | Did the table change? | [The Shapefile export runs, but the table changed](plays/the-shapefile-export-runs-but-the-table-changed.md) |
