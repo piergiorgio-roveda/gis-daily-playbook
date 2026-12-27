@@ -276,4 +276,5 @@ A separate reader, an agent that did not know the play, followed a first draft o
 - Tools: QGIS 3.44.10 and QGIS 4.2.3, GDAL 3.12.4, on Windows 11
 - Data: invented values, because the play is about the table and not about the shapes
 - Date: 2026-12-26
+- Extracts of the tests, with the ones that failed: [how we tested](../trials/the-shapefile-export-runs-but-the-table-changed.md)
 - Not tested: Linux and macOS, layers on a database server, files near the limit of 2 GB, other programs that read the Shapefile. The snippet and the tools ran in the Python of QGIS, not in its windows. The names of tools and options were not checked there

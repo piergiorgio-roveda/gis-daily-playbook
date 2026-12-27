@@ -71,3 +71,42 @@ The two readers found 22 defects in all. We corrected them in the text or in the
 
 Tools: QGIS 3.44.10 and 4.2.3, GeoPandas and Shapely, on Windows 11.
 Data: ISPRA, [Mosaicatura delle aree a pericolosità idraulica](https://idrogeo.isprambiente.it/app/page/open-data), v. 5.0, 2020, CC BY-SA 4.0, and its indicators by town, CC BY 4.0. ISTAT, boundaries of 1 January 2026, CC BY 4.0. The other layers are invented.
+
+## Make the data again
+
+This repo has no data files. The open files are here:
+
+| Open file | Address and size | What we used |
+|---|---|---|
+| Flood zones, ISPRA, v. 5.0, 2020 | [ZIP, 754 MB](https://idrogeo.isprambiente.it/opendata/wms/Mosaicatura_ISPRA_2020_aree_pericolosita_idraulica.zip) | The four files `HPH_Mosaicatura_ISPRA_2020_pericolosita_idraulica_elevata`: frequent floods, 351 MB |
+| Towns, ISTAT, 1 January 2026, detailed | [ZIP, 99 MB](https://www.istat.it/storage/cartografia/confini_amministrativi/non_generalizzati/2026/Limiti01012026.zip) | The folder `Com01012026`. The Marche have `COD_REG` = 11 |
+| Indicators by town, ISPRA, read on 2026-12-27 | [CSV, 4 MB](https://idrogeo.isprambiente.it/api/pir/comuni/export?outputFormat=csv) | The field `ar_id_p3`. It is `-1` where there are no data |
+
+Join the table to the towns with `pro_com` = `PRO_COM`. Each site is a rectangle, 500 metres wide and 400 high. These are the coordinates of its south-west corner, in EPSG:32632:
+
+| Site | East | North |
+|---|---|---|
+| Colli del Tronto, on a flood zone | 887906.79 | 4755973.43 |
+| Folignano | 879827.55 | 4751291.94 |
+| Senigallia | 839539.98 | 4844342.66 |
+| Border of Castel di Lama and Ascoli Piceno | 885514.51 | 4756313.99 |
+| Border of Pesaro and Fano | 816451.07 | 4862913.91 |
+
+This code makes the damaged zone of point 4 and the well of point 5, with their site. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
+
+```python
+from pathlib import Path
+import geopandas as gpd
+from shapely.geometry import MultiPolygon, Point, box
+
+FOLDER = Path("path/to/empty-folder")  # change this
+x, y = 500000, 5000000
+layers = {
+    "site": box(x, y, x + 400, y + 400),  # 16 hectares
+    "studied": box(x - 5000, y - 5000, x + 5000, y + 5000),
+    "damaged_zone": MultiPolygon([box(x - 100, y - 100, x + 500, y + 500), box(x - 50, y - 50, x + 900, y + 600)]),  # two parts that overlap
+    "well": Point(x + 450, y + 200),  # 50 metres outside the site
+}
+for name, shape in layers.items():
+    gpd.GeoDataFrame({"name": [name]}, geometry=[shape], crs=32632).to_file(FOLDER / f"{name}.gpkg", layer=name)
+```

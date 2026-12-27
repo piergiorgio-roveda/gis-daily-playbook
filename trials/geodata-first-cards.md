@@ -77,3 +77,22 @@ So 2,833 against 2,709 looked like missing buildings. With the same rule, only 2
 
 Tools: QGIS 3.44.10 and 4.2.3, pyogrio, shapely, pyproj and pyarrow, on Windows 11.
 Data: © OpenStreetMap contributors, Overture Maps Foundation (release 2026-12-16.0), ODbL. ISTAT, edition of 1 January 2026, CC BY 4.0. geoBoundaries, build of 2026-11-02, CC BY 3.0 for Italy.
+
+## Make the data again
+
+This repo has no data files. Each card has the steps to get its data. These are the exact files of this page:
+
+| Open file | Address and size |
+|---|---|
+| ISTAT, 1 January 2026, generalized | [ZIP, 10 MB](https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip) |
+| geoBoundaries, Italy, build of 2 November 2026 | GeoJSON: [level 1, 20 MB](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ITA/ADM1/geoBoundaries-ITA-ADM1.geojson), [level 2, 25 MB](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ITA/ADM2/geoBoundaries-ITA-ADM2.geojson), [level 3, 41 MB](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ITA/ADM3/geoBoundaries-ITA-ADM3.geojson) |
+| Overture Maps, release `2026-12-16.0` | The code of [another page](the-layer-is-in-the-right-city-but-200-metres-away.md#make-the-data-again) reads our part, some MB. Our counts need the columns `sources`, `names`, `height` and `class` too. Old releases do not stay online for ever |
+
+OpenStreetMap changes every day, but Overpass can give the state of a past moment. Use the query of the [card](../geodata/world/openstreetmap-buildings.md) with this first line:
+
+```text
+[out:xml][timeout:90][date:"2026-12-26T11:36:49Z"][bbox:45.456,9.178,45.474,9.203];
+```
+
+It gives 2,833 buildings. For the 2,281 of the morning, take out `relation["building"];` too.
+The area is the centre of Milan, from 9.178 to 9.203 east and from 45.456 to 45.474 north. No file of this page is invented.

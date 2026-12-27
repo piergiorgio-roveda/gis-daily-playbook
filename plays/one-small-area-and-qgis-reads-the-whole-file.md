@@ -2,7 +2,7 @@
 title: "One small area, and QGIS reads the whole file"
 description: "Find out before you start if a step needs seconds or an hour, and take only the part that you need out of a large file."
 slug: one-small-area-and-qgis-reads-the-whole-file
-version: 1
+version: 2
 ---
 
 # One small area, and QGIS reads the whole file
@@ -164,14 +164,14 @@ This check does not see an old index or a wrong distance, because they are the s
 
 ## Tested with
 
-We compared the 55 towns around Bologna with the flood zones of Italy, published by ISPRA. The Shapefile has 344 MB, no index, and only 28,791 records.
+We compared the 55 towns around Bologna with the flood zones of Italy, published by ISPRA. The Shapefile has 351 MB with its table, no index, and only 28,791 records.
 One of them has 2,756,811 points: it joins the zones along the rivers of the north, from the Po valley to the north-east, in one shape.
 
 | Large file | One town | All 55 towns |
 |---|---|---|
 | The original Shapefile, no index | 127 seconds | about 2 hours, calculated |
 | The whole file as a GeoPackage, with an index | 80 seconds | about 73 minutes, calculated |
-| The part of step 6, with "Clip features to extent" | 0.3 seconds | 10 seconds, measured |
+| The part of step 6, with "Clip features to extent" | 0.3 seconds | 11 seconds, measured |
 
 Taking the part out needed 135 seconds. It has 334 records. For the town at the edge, the three files give the same 2 zones.
 To compare all the towns we turned off the check of the shapes in QGIS. The original then needed 58 minutes, measured, and the part 8 seconds. Both give the same 280 pairs.
@@ -186,7 +186,7 @@ A second test has 1,000,000 invented buildings and 300 circles in one town. Ther
 | GeoJSON | not possible | about 55 minutes, calculated |
 | The part of the GeoJSON, as a GeoPackage | yes | 0.4 seconds |
 
-With 60 of these circles, "Intersection" needed 19 seconds with the circles as input, and 7 minutes with the buildings as input.
+With 60 of these circles, "Intersection" needed 19 seconds with the circles as input. With the buildings as input it needed from 33 seconds to 7 minutes: it is slow when the circles are in a file, and faster when they are a temporary layer.
 We also tried an old index next to a newer Shapefile: QGIS found 0 of 11 points, with no warning. After step 3 it found all of them.
 A separate reader, an agent that did not know the play, tried a first draft on four jobs with other data: 40 schools and 600,000 trees, 18 towns and the flood zones, 12 areas and 200,000 wells, 500 plots everywhere.
 The answers were 1,426, 125, 224 and 1,480 pairs, as in GeoPandas, but only because the reader corrected some steps. The reader found 15 defects. For example, circles that were too small, a result without points, an old index that was not seen. A second reader tried the corrected version with new data: 25 stops and 300,000 roads, 21 towns and the flood zones, 9 parks and 250,000 trees. The answers were right: 176, 360 and 141 pairs. This reader found 11 more points, and we corrected them. No reader has tried this last version.

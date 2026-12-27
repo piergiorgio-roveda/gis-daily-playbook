@@ -64,3 +64,15 @@ They send you to the license of each country, and for most countries they say "T
 
 Tools: QGIS 3.44.10 and 4.2.3, pyogrio, shapely, pyproj and pandas, on Windows 11.
 Data: Eurostat, GISCO, from national registers. Edition "last available" of 2 December 2026, and edition 2023.
+
+## Make the data again
+
+This repo has no data files. The open files are here:
+
+| Open file | Address and size | What we used |
+|---|---|---|
+| Healthcare services, Eurostat, GISCO, file of 2 December 2026 | [GeoPackage, 5 MB](https://gisco-services.ec.europa.eu/pub/healthcare/last_available/gpkg/EU.gpkg) | All the 14,027 records |
+| The same, edition 2023 | [GeoPackage, 6 MB](https://gisco-services.ec.europa.eu/pub/healthcare/2023/gpkg/EU.gpkg) | The 1,193 hospitals of Sweden in point 2: `cntr_id` = `SE` and `comments` = `Sjukhus` |
+
+Eurostat can put a new edition at the first address. If the file does not have 14,027 records, the numbers of this page are not the ones of your file.
+No file of this page is invented.

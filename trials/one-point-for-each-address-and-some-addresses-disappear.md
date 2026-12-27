@@ -74,3 +74,44 @@ The two readers found 27 defects in all. We corrected them, and no reader has tr
 
 Tools: QGIS 3.44.10 and 4.2.3, pyogrio and pandas, on Windows 11.
 Data: Eurostat, GISCO, from national registers. The other layers are invented.
+
+## Make the data again
+
+This repo has no data files. The open file is here:
+
+| Open file | Address and size | What we used |
+|---|---|---|
+| Healthcare services, Eurostat, GISCO, file of 2 December 2026 | [GeoPackage, 5 MB](https://gisco-services.ec.europa.eu/pub/healthcare/last_available/gpkg/EU.gpkg) | The records with `cntr_id` = `FR` or `PL`, without the field `id`: 3,898 and 1,476 |
+
+Eurostat can put a new edition at the same address. Then the numbers of this page change.
+
+This code makes the 300,000 points of point 4, always the same ones. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
+
+```python
+from pathlib import Path
+import geopandas as gpd
+import numpy as np
+import pandas as pd
+
+FOLDER = Path("path/to/empty-folder")  # change this
+n, dice = 300000, np.random.default_rng(1)  # a fixed seed: each run gives the same points
+place = dice.integers(0, n // 2, n)  # about 2.3 points for each address
+street, number = place // 40, place % 40 + 1
+same = np.where(number % 10 == 2, number - 1, number)  # some addresses are in both cities
+address = pd.Series([f"Street {s} {k}" for s, k in zip(street, same)], dtype=object)
+address[dice.random(n) < 0.01] = None  # 1% has no address
+x = street % 1000 * 50 + number + dice.random(n) + 500000
+y = street // 1000 * 50 + dice.random(n) * 20 + 6500000
+city = np.where(place % 2 == 0, "North", "South")
+points = gpd.GeoDataFrame({"address": address, "city": city}, geometry=gpd.points_from_xy(x, y), crs=3006)
+points.to_file(FOLDER / "points.gpkg", layer="points")
+```
+
+To get 132,328 records, write `KEYS = ["city", "address"]` in the snippet of the play.
+
+The towns of point 3 and the buildings of point 5 are invented too:
+
+- Four towns with some streets, and one to three points for each house number. Two towns have the same name, in two provinces.
+- Two towns with one to four buildings for each address, and a field with the area. The new file has the same buildings in another order.
+
+With other random values the numbers change, but the two mistakes stay.

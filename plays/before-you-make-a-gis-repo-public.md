@@ -2,7 +2,7 @@
 title: "Before you make a GIS repo public"
 description: "Find the passwords, server names, local paths and data that stay hidden in QGIS projects and in the git history."
 slug: before-you-make-a-gis-repo-public
-version: 1
+version: 2
 ---
 
 # Before you make a GIS repo public
@@ -38,7 +38,7 @@ You do not need it to share a single map or a single dataset: export that and se
    - **remove that layer from the project and add it again** with the new configuration. If you only change its source, the old password can stay in the file;
    - use a PostgreSQL service if the server name must stay private too;
    - save layer paths as relative, in the project properties, and keep every layer file inside the repo;
-   - set `core/projects/anonymize_saved_projects` to `true`, in the advanced settings of QGIS, to leave out your user name;
+   - to leave out your user name, set one option to `true` in the advanced settings of QGIS: `core/projects/anonymize_saved_projects` in QGIS 3, `project/anonymize-saved` in QGIS 4. The name of the other version does nothing;
    - save the project, then delete the backup that QGIS leaves next to it, such as `map.qgs~`.
 7. Decide about the history:
    - every finding in `history` is a false alarm: you can publish this repo;
@@ -175,9 +175,11 @@ Do this by hand, on a copy, without the snippet. It covers the QGIS projects, no
 The test used two small repos, on Windows 11. The clean one gave 0 findings.
 The other had a fake password in a deleted project, a backup file, a tag message and a copied file. The snippet found all of them.
 The check by hand gave the same result on the QGIS projects.
-A separate reader, an agent that did not know the play, followed a first version. This version corrects what stopped it.
+A separate reader, an agent that did not know the play, followed a first draft. The published text corrects what stopped it.
+Version 2 adds the option of QGIS 4 that leaves out the user name. We tried both names in both versions.
 
-- Tools: git 2.54.0, Python 3.14.5, QGIS 3.44.10
+- Tools: git 2.54.0, Python 3.14.5, QGIS 3.44.10. For version 2, QGIS 4.2.3 too
 - Data: the `countries` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain
-- Date: 2026-12-24
+- Date: 2026-12-24, and 2026-12-27 for version 2
+- Extracts of the tests, with the ones that failed: [how we tested](../trials/before-you-make-a-gis-repo-public.md)
 - Not tested: Linux and macOS, a real PostgreSQL connection, real Git LFS files, repos with a long history. The QGIS projects were changed with Python, not in the QGIS windows.
