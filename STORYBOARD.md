@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-27: No overlap does not mean no constraint
+
+**In one line:** In 195 towns of one Italian region the layer of frequent floods shows nothing, because nobody had the data. The result in QGIS is zero, as in a town without floods.
+
+1. **The problem.** You overlay a site with the flood zones and the result is zero, so the report says "no constraint".
+   But zero is also the result where nobody studied the land.
+2. **What we did not expect.** Our own example was wrong. We took each town with data as studied, and Pesaro has data for one corner only.
+   A separate reader, an agent that did not know the play, found it.
+3. **The result.** Three answers for each layer, in hectares: touched, not verified, not touched. The land that nobody studied is not hidden in a zero any more.
+4. **Still open.** We know which towns have no data, not where the study ends. The play leaves out the towns next to the gap, which is prudent and not exact.
+
+**Links:** [play](plays/no-overlap-does-not-mean-no-constraint.md),
+[how we tested](trials/no-overlap-does-not-mean-no-constraint.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/21).
+
 ## 2026-12-26: One point for each address, and some addresses disappear
 
 **In one line:** We kept one point for each street and number of the French health services, and more than 900 places left the map. There was no error.
