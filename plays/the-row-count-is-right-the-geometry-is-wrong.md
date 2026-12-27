@@ -201,4 +201,5 @@ A separate reader, an agent that did not know the play, followed a first version
 - Tools: QGIS 3.44.10 and QGIS 4.2.3, GDAL 3.12.4, on Windows 11
 - Data: the `countries` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain
 - Date: 2026-12-25
+- Extracts of the tests, with the ones that failed: [how we tested](../trials/the-row-count-is-right-the-geometry-is-wrong.md)
 - Not tested: Linux and macOS, layers on a database server, layers with millions of records. The snippet ran in the Python of QGIS, not in its console window.

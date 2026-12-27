@@ -31,7 +31,7 @@ In Milan it tests 111 of them in some seconds, and one is left.
 
 ## 3. Our first draft corrected a layer that nobody can correct
 
-We turned the same buildings by 0.6 degrees, as it happens with a drawing. No CRS is right for this layer.
+We turned the same buildings by 0.6 degrees and moved them by about 200 metres, as it happens with a drawing. No CRS is right for this layer.
 The first draft gave an answer, and no warning:
 
 ```text
@@ -44,7 +44,7 @@ The distance alone was not enough. We had to compare the points with each other:
 
 ![Two layers read as ED50. In the old ED50 layer the three points are left by 8.9 metres in the same direction. In the turned layer they are left by 15.4, 1.7 and 15.5 metres in different directions.](https://geo-source.ams3.digitaloceanspaces.com/gis-daily-playbook/the-layer-is-in-the-right-city-but-200-metres-away/v1/03-turned-layer.svg)
 
-The published version says:
+The figure rounds the last distance to 15.5, and the snippet to 15.6. The published version says:
 
 ```text
 15.6 m, points disagree by 18.4 m: EPSG:23032 ED50 / UTM zone 32N
@@ -91,3 +91,60 @@ It is false, and the snippet cannot know it. This is why the play sends you to t
 
 Tools: QGIS 3.44.10 and 4.2.3, GDAL 3.12.4 and 3.13.3, pyproj 3.7.2, on Windows 11.
 Data: Overture Maps buildings, release 2026-12-16.0, and OpenStreetMap, 2026-12-26. License ODbL: © OpenStreetMap contributors, Overture Maps Foundation.
+
+## Make the data again
+
+This repo has no data files. The two sources give the data of the area from 9.178 to 9.203 east and from 45.456 to 45.474 north.
+
+**Overture Maps**, release `2026-12-16.0`. This code reads the part of one file on the server, and writes the 2,709 buildings that are completely inside the area. It uses the network, for some MB.
+It needs Python with GeoPandas and PyArrow. The PyArrow that comes with QGIS for Windows cannot read from that server, so use another Python. Old releases do not stay online for ever.
+
+```python
+import geopandas as gpd
+import pyarrow.compute as pc
+import pyarrow.parquet as pq
+from pyarrow import fs
+
+OUT = "path/to/buildings.geojson"  # change this
+PART = "overturemaps-us-west-2/release/2026-12-16.0/theme=buildings/type=building/part-00204-41b2bea4-db76-59f0-91ff-07b2d0830750-c000.zstd.parquet"
+west, south, east, north = 9.178, 45.456, 9.203, 45.474
+inside = (pc.field("bbox", "xmin") >= west) & (pc.field("bbox", "xmax") <= east) & (pc.field("bbox", "ymin") >= south) & (pc.field("bbox", "ymax") <= north)
+server = fs.S3FileSystem(anonymous=True, region="us-west-2")
+table = pq.read_table(PART, columns=["id", "geometry"], filters=inside, filesystem=server)
+shapes = gpd.GeoSeries.from_wkb(table["geometry"].to_pylist(), crs=4326)
+gpd.GeoDataFrame({"id": table["id"].to_pylist()}, geometry=shapes).to_file(OUT)
+print(len(shapes))
+```
+
+**OpenStreetMap**, as it was that morning: 2,281 buildings and 5,939 roads. Save this query as `query.txt`, and send it with the command of our [card](../geodata/world/openstreetmap-buildings.md).
+
+```text
+[out:xml][timeout:120][date:"2026-12-26T08:20:51Z"][bbox:45.456,9.178,45.474,9.203];
+(way["building"];way["highway"];);
+(._;>;);
+out;
+```
+
+The file `buildings.osm` opens in QGIS. The buildings are in the layer `multipolygons`, where `building` has a value. The roads are in `lines`, where `highway` has a value, except 70 closed ones in `multipolygons`.
+
+This code makes the layers with an error from a file with the right buildings. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
+
+```python
+from pathlib import Path
+import geopandas as gpd
+from pyproj import Transformer
+
+FOLDER = Path("path/to/empty-folder")  # change this
+RIGHT = "path/to/buildings.geojson"  # change this: the buildings of Overture Maps, in EPSG:4326
+right = gpd.read_file(RIGHT)[["geometry"]].set_crs(4326, allow_override=True).to_crs(32632)
+middle = Transformer.from_crs(4326, 32632, always_xy=True).transform(9.19, 45.464)
+layers = {
+    "ed50": right.to_crs(23032).geometry,  # the numbers of ED50, point 1
+    "turned": right.rotate(0.6, origin=middle).translate(80, 190),  # point 3
+    "moved_by_hand": right.translate(83, 198),  # point 5
+}
+for name, shapes in layers.items():
+    gpd.GeoDataFrame(geometry=shapes.set_crs(32632, allow_override=True)).to_file(FOLDER / f"{name}.gpkg", layer=name)  # the label is always EPSG:32632
+```
+
+For ED50 pyproj chooses between formulas that differ by some metres. The choice can change with the files that are on your computer.

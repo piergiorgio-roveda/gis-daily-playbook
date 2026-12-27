@@ -132,4 +132,5 @@ These are examples, not a proof.
 - Tools: four Claude agents, GDAL 3.12.4 from QGIS 3.44.10, on Windows 11
 - Data: the `countries` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain
 - Date: 2026-12-25
+- Extracts of the tests, with the ones that failed: [how we tested](../trials/a-plan-your-agent-can-resume-tomorrow.md)
 - Not tested: agents of other companies, a person as the reader, work that lasts many days

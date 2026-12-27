@@ -72,3 +72,41 @@ Two readers, one after the other, found 15 and 11 defects. We corrected them, an
 
 Tools: QGIS 3.44.10 and 4.2.3, on Windows 11.
 Data: ISPRA, [Mosaicatura delle aree a pericolosità idraulica](https://idrogeo.isprambiente.it/app/page/open-data), v. 5.0, 2020, CC BY-SA 4.0. ISTAT, boundaries of 1 January 2026, CC BY 4.0. The buildings are invented.
+
+## Make the data again
+
+This repo has no data files. The open files are here:
+
+| Open file | Address and size | What we used |
+|---|---|---|
+| Flood zones, ISPRA, v. 5.0, 2020 | [ZIP, 754 MB](https://idrogeo.isprambiente.it/opendata/wms/Mosaicatura_ISPRA_2020_aree_pericolosita_idraulica.zip) | The four files `HPH_Mosaicatura_ISPRA_2020_pericolosita_idraulica_elevata`: frequent floods, 351 MB |
+| Towns, ISTAT, 1 January 2026, detailed | [ZIP, 99 MB](https://www.istat.it/storage/cartografia/confini_amministrativi/non_generalizzati/2026/Limiti01012026.zip) | The folder `Com01012026`. The 55 towns of Bologna have `COD_PROV` = 37 |
+
+This code makes the 1,000,000 buildings and the 300 circles, always the same ones. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network. It takes some minutes and about 1 GB.
+
+```python
+from pathlib import Path
+import geopandas as gpd
+import numpy as np
+import shapely
+
+FOLDER = Path("path/to/empty-folder")  # change this
+n, dice = 1_000_000, np.random.default_rng(7)  # a fixed seed: each run gives the same buildings
+centres, town = dice.uniform(0, 200000, (2000, 2)), dice.integers(0, 2000, n)
+x, y = (centres[town] + dice.normal(0, 900, (n, 2)) + [400000, 4950000]).T
+half = dice.uniform(4, 15, n)
+table = {"code": [f"B{i:07d}" for i in range(n)], "town": [f"town {k:04d}" for k in town], "floors": dice.integers(1, 9, n),
+         "year": dice.integers(1850, 2026, n), "use": dice.choice(["home", "shop", "office", "school"], n)}
+buildings = gpd.GeoDataFrame(table, geometry=shapely.box(x - half, y - half, x + half, y + half), crs=32632)
+sites = dice.uniform(-1500, 1500, (300, 2)) + centres[0] + [400000, 4950000]
+circles = gpd.GeoDataFrame({"site": range(300)}, geometry=shapely.buffer(shapely.points(sites), 100), crs=32632)
+circles.to_file(FOLDER / "circles.gpkg")
+buildings.to_file(FOLDER / "buildings.gpkg")
+buildings.to_file(FOLDER / "buildings.shp")
+buildings.to_crs(4326).to_file(FOLDER / "buildings.geojson")
+```
+
+The circles and the buildings make 719 pairs.
+
+For the old index of point 4, make two Shapefiles with 1,000 points on a line. In the second one all the points are 5 km away. Create the index of the first, and copy its `.qix` file next to the second with the name of the second.
+The schools and the trees of point 6 are random points around one town. With other points the numbers change, but the wrong order still gives 0 records.

@@ -103,3 +103,30 @@ In one case the published version cannot decide. If the table has a region `1` a
 
 Tools: QGIS 3.44.10 and 4.2.3, GDAL 3.12.4 and 3.13.3, on Windows 11. Both pairs gave the same results, except where the page says so.
 Data: the `states_provinces` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain. The values of the table are invented.
+
+## Make the data again
+
+This repo has no data files. The world map comes with QGIS. It is the file `resources/data/world_map.gpkg`, in the folder that `QgsApplication.pkgDataPath()` gives in the Python Console.
+The states are the records of `states_provinces` with `iso_a2` = `US`, and their code is the last two characters of `fips`.
+
+This code makes the layer and the table with the 51 codes. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
+
+```python
+from pathlib import Path
+import geopandas as gpd
+
+FOLDER = Path("path/to/empty-folder")  # change this
+WORLD = "path/to/world_map.gpkg"  # change this
+states = gpd.read_file(WORLD, layer="states_provinces", where="iso_a2 = 'US'")
+states["code"] = states.fips.str[2:]
+states = states.sort_values("code")[["code", "name", "geometry"]]
+states.to_file(FOLDER / "states.gpkg", layer="states")
+rows = [f"{code},{10 * i}" for i, code in enumerate(states.code, 1)]
+(FOLDER / "people.csv").write_text("\n".join(["code,value", *rows]) + "\n", encoding="utf-8")
+```
+
+The values are 10, 20, 30 and so on, so the total is 13,260.
+The other cases are short lists of codes, and you can write them by hand:
+
+- **Point 3.** The layer has `1`, `01`, `02` and `10`. The table has `01`, `02` and `10`.
+- **Point 4.** The table has decimal numbers, and some are large, such as 1000000 and 2000000.

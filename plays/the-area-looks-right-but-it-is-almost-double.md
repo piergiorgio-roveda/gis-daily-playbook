@@ -194,4 +194,5 @@ Version 2 corrects the command of "How to check" for names with a hyphen or a sp
 - Tools: QGIS 3.44.10 and QGIS 4.2.3, GDAL 3.12.4, on Windows 11
 - Data: the `countries` layer of the world map that comes with QGIS, from Natural Earth 4.1.0, public domain. The parcels are squares drawn for the test
 - Date: 2026-12-25, and 2026-12-26 for the command of "How to check"
+- Extracts of the tests, with the ones that failed: [how we tested](../trials/the-area-looks-right-but-it-is-almost-double.md)
 - Not tested: Linux and macOS, layers on a database server. The snippet and the expressions ran in the Python of QGIS, not in its windows. The names of tools and settings were not checked there
