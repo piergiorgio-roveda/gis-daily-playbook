@@ -17,7 +17,8 @@ The first one for Europe, on [healthcare services](geodata/europe/eurostat-healt
 [a layer that is 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md), from [issue 13](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/13),
 [one point for each address](plays/one-point-for-each-address-and-some-addresses-disappear.md), from [issue 19](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/19),
 [zero overlap on land that nobody studied](plays/no-overlap-does-not-mean-no-constraint.md), from [issue 21](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/21),
-and [small areas of large files](plays/one-small-area-and-qgis-reads-the-whole-file.md), from [issue 23](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/23).
+[small areas of large files](plays/one-small-area-and-qgis-reads-the-whole-file.md), from [issue 23](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/23),
+and [the right format for each job](plays/the-file-opens-but-it-is-wrong-for-the-next-job.md), from [issue 27](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/27).
 
 **News on Telegram and LinkedIn.** A short message says what is new, with the problem and the link. The channel is [Gistipster](https://t.me/geodashboard).
 

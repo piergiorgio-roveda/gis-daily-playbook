@@ -5,6 +5,20 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-27: The file opens, but it is wrong for the next job
+
+**In one line:** You send 330 towns with a color for each province, and they arrive all in one color. The file is right, and it is wrong for the next job.
+
+1. **The problem.** You export a layer in your usual format and it opens. The person who receives it has another job, and the colors, the names or the shapes that they need are not in the file.
+2. **What we did not expect.** Our first check looked at labels and not at places. It said READY for a file that a web map cannot show.
+   For a drawing of points it refused the good file and accepted the one without names. A separate reader, an agent that did not know the play, found both.
+3. **The result.** Six jobs, each with its format and the way to make it. A snippet opens what you are going to send and says what is missing for that job.
+4. **Still open.** We did not try a commercial CAD program, Excel or a web page in a browser.
+
+**Links:** [play](plays/the-file-opens-but-it-is-wrong-for-the-next-job.md),
+[how we tested](trials/the-file-opens-but-it-is-wrong-for-the-next-job.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/27).
+
 ## 2026-12-27: One small area, and QGIS reads the whole file
 
 **In one line:** Which flood zones touch 55 towns? On the original file QGIS needed 58 minutes. On the part that the question needs, it needed 8 seconds, with the same answer.
