@@ -16,6 +16,7 @@ who receives it finds the problem. These plays help you find it first.
 | converted or reprojected a layer | Is each shape still on the right record? | [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md) |
 | joined a table to a layer | Why are some records empty? | [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md) |
 | exported to a Shapefile | Did the table change? | [The Shapefile export runs, but the table changed](plays/the-shapefile-export-runs-but-the-table-changed.md) |
+| prepared a file for someone else | Can they do their job with it? | [The file opens, but it is wrong for the next job](plays/the-file-opens-but-it-is-wrong-for-the-next-job.md) |
 | received a layer that is near its place, but not on it | Is the label of the CRS wrong? | [The layer is in the right city, but 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md) |
 | hidden the repeated points of a layer | Is every address still on the map? | [One point for each address, and some addresses disappear](plays/one-point-for-each-address-and-some-addresses-disappear.md) |
 | compared a few places with a very large file | Does QGIS need seconds or an hour? | [One small area, and QGIS reads the whole file](plays/one-small-area-and-qgis-reads-the-whole-file.md) |
