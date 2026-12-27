@@ -5,6 +5,20 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-28: The map is right, but it answers another question
+
+**In one line:** Someone asks for the towns that are far from a hospital. With one choice changed, the answer is 0 towns or 113, and no map is wrong.
+
+1. **The problem.** A request for a map has choices inside, and nobody says them. You choose alone, the map has no error, and the person needed another one.
+2. **What we did not expect.** Our first snippet hid the most important question. The number of beds was a text in the file, so the map did not change when we asked for large hospitals only.
+   With the right numbers it goes from 30 towns to 113. A separate reader, an agent that did not know the play, found it.
+3. **The result.** A snippet that tries all the answers and says which ones are worth a question. The message for the person has three short questions, with the counts.
+4. **Still open.** Nobody has used the message with a real person yet. The snippet is only for "near" and "far", in a straight line.
+
+**Links:** [play](plays/the-map-is-right-but-it-answers-another-question.md),
+[how we tested](trials/the-map-is-right-but-it-answers-another-question.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/29).
+
 ## 2026-12-27: The file opens, but it is wrong for the next job
 
 **In one line:** You send 330 towns with a color for each province, and they arrive all in one color. The file is right, and it is wrong for the next job.
