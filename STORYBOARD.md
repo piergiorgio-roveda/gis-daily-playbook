@@ -5,6 +5,20 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-29: The map stops at the circle, but the count does not
+
+**In one line:** You clip the census areas with a circle, and each piece keeps all the people of its area. Near the station of Bologna the sum is 10,252 people, where an estimate gives 6,520.
+
+1. **The problem.** You count the people in a circle, a flood zone or a project area. The map is cut at the line, and the table is not. There is no warning.
+2. **What we did not expect.** Our snippet lost people too. Two circles that overlap, in one shape, gave 310 people in place of 409, because the repair of the shape made a hole. A separate reader, an agent that did not know the play, found it.
+   A second reader found that after a lot of work on the uncertain areas the decision was still open. Now that work changes all three numbers.
+3. **The result.** A snippet that gives an estimate, with the lowest and the highest number that are possible, and names the areas to look at. In an invented town where we know each home, the real number was always between the two.
+4. **Still open.** In a real town nobody knows the right number. We tried only the census of one region of Italy.
+
+**Links:** [play](plays/the-map-stops-at-the-circle-but-the-count-does-not.md),
+[how we tested](trials/the-map-stops-at-the-circle-but-the-count-does-not.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/31).
+
 ## 2026-12-28: The map is right, but it answers another question
 
 **In one line:** Someone asks for the towns that are far from a hospital. With one choice changed, the answer is 0 towns or 113, and no map is wrong.
