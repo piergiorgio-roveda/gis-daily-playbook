@@ -5,6 +5,20 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-29: Same data, two maps, and each one tells another story
+
+**In one line:** The groups behind the colors decide what people see. With the same table, 66 of 330 towns have the darkest color, or 4, or 2.
+
+1. **The problem.** You press "Classify" and the program puts the values in groups. There are several ways to do it, and usually nobody chooses one or writes it on the map.
+2. **What we did not expect.** QGIS counts an empty value as 0 when it makes the groups, with no warning. And one infinite value in the data closes QGIS when you choose "Natural Breaks".
+   We typed round limits by hand, and Bologna lost its color: the window rounds the highest value. Two separate readers, agents that did not know the play, found the last two.
+3. **The result.** A snippet that says how many places change color with another way, and a table to choose the way from what the reader must see. Two maps get the same limits.
+4. **Still open.** We did not ask real people what they understand from the four maps.
+
+**Links:** [play](plays/same-data-two-maps-and-each-one-tells-another-story.md),
+[how we tested](trials/same-data-two-maps-and-each-one-tells-another-story.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/33).
+
 ## 2026-12-29: The map stops at the circle, but the count does not
 
 **In one line:** You clip the census areas with a circle, and each piece keeps all the people of its area. Near the station of Bologna the sum is 10,252 people, where an estimate gives 6,520.

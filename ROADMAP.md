@@ -20,7 +20,8 @@ The first one for Europe, on [healthcare services](geodata/europe/eurostat-healt
 [small areas of large files](plays/one-small-area-and-qgis-reads-the-whole-file.md), from [issue 23](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/23),
 [the right format for each job](plays/the-file-opens-but-it-is-wrong-for-the-next-job.md), from [issue 27](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/27),
 [the question before the map](plays/the-map-is-right-but-it-answers-another-question.md), from [issue 29](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/29),
-and [counting people in a zone](plays/the-map-stops-at-the-circle-but-the-count-does-not.md), from [issue 31](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/31).
+[counting people in a zone](plays/the-map-stops-at-the-circle-but-the-count-does-not.md), from [issue 31](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/31),
+and [the colors of a map](plays/same-data-two-maps-and-each-one-tells-another-story.md), from [issue 33](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/33).
 
 **News on Telegram and LinkedIn.** A short message says what is new, with the problem and the link. The channel is [Gistipster](https://t.me/geodashboard).
 
