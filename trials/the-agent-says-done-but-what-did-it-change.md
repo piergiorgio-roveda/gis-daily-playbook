@@ -84,7 +84,9 @@ Data: all invented. The town does not exist.
 
 ## Make the data again
 
-This repo has no data files. This code makes the data of the example: 60 stops, 3 depots and 6 districts. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
+This repo has no data files. The two projects of the example are ready to download in the [exercise](https://huggingface.co/datasets/pjhooker/the-agent-says-done-but-what-did-it-change), on Hugging Face.
+
+This code makes the data of the example again: 60 stops, 3 depots and 6 districts. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
 
 ```python
 import random
