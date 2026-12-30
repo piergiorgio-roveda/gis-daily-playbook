@@ -2,7 +2,7 @@
 title: "The agent says done, but what did it change?"
 description: "Give an agent, or a colleague, a copy of your QGIS project that cannot touch your data, and then list every difference."
 slug: the-agent-says-done-but-what-did-it-change
-version: 1
+version: 2
 ---
 
 # The agent says done, but what did it change?
@@ -59,6 +59,9 @@ After the work:
 10. If all is right, use `work` as your new project. If not, do not repair it by hand: copy `keep` again to a new folder, and write a better request.
     If you want only a part, start from a new copy and ask only for that part.
 11. Follow "How to check". Do not delete `keep` until the new project is in use.
+
+Do you want to try it first? There is a small [exercise](https://huggingface.co/datasets/pjhooker/the-agent-says-done-but-what-did-it-change) with an invented project, before and after the work, and the answers.
+It is on Hugging Face, a site for data and models. You can download it without an account.
 
 ## Snippet
 
