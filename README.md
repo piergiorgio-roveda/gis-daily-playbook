@@ -26,6 +26,7 @@ who receives it finds the problem. These plays help you find it first.
 | colored a map by a number | Do the colors say what the data say? | [Same data, two maps, and each one tells another story](plays/same-data-two-maps-and-each-one-tells-another-story.md) |
 | calculated areas or densities | Is this number real? | [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md) |
 | decided to publish a project | Is there a password inside? | [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md) |
+| received your project back from an agent or a colleague | What else did they change? | [The agent says done, but what did it change?](plays/the-agent-says-done-but-what-did-it-change.md) |
 | stopped work with an agent | Will it know where to start tomorrow? | [A plan your agent can resume tomorrow](plays/a-plan-your-agent-can-resume-tomorrow.md) |
 
 The collection is small and grows one problem at a time.
