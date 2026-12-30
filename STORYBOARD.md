@@ -5,6 +5,20 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-30: The agent says done, but what did it change?
+
+**In one line:** You ask for two small changes in a QGIS project. The map looks right, and seven other things are different. A copy of the project does not always protect the original data.
+
+1. **The problem.** An agent, a colleague or a supplier gives you back a project and says "done". You see what you asked for. Nothing tells you about the rest.
+2. **What we did not expect.** Our own first steps were not safe. We said to save the paths as "Relative", and the copy still opened the files of the office. Our check by hand said that this copy was safe.
+   A separate reader, an agent that did not know the play, found both. A second one deleted the rows of a table that no layer opens, and our snippet said "Differences: 0".
+3. **The result.** Steps to make a copy that cannot touch the original data, and a snippet that lists what is different, record by record. We gave the same request to a real agent, one time, and it changed only what we asked.
+4. **Still open.** We did not try a database. The snippet does not compare everything, and the play says what is missing.
+
+**Links:** [play](plays/the-agent-says-done-but-what-did-it-change.md),
+[how we tested](trials/the-agent-says-done-but-what-did-it-change.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/35).
+
 ## 2026-12-29: Same data, two maps, and each one tells another story
 
 **In one line:** The groups behind the colors decide what people see. With the same table, 66 of 330 towns have the darkest color, or 4, or 2.
