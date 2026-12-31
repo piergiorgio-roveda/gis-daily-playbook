@@ -24,7 +24,8 @@ The first one for Europe, on [healthcare services](geodata/europe/eurostat-healt
 [the colors of a map](plays/same-data-two-maps-and-each-one-tells-another-story.md), from [issue 33](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/33),
 [what an agent changed in a project](plays/the-agent-says-done-but-what-did-it-change.md), from [issue 35](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/35),
 [the walk behind a circle](plays/the-circle-says-near-but-the-walk-is-long.md), from [issue 39](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/39),
-and [the points at 0,0](plays/the-points-are-all-there-but-some-are-in-the-ocean.md), from [issue 43](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/43).
+[the points at 0,0](plays/the-points-are-all-there-but-some-are-in-the-ocean.md), from [issue 43](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/43),
+and [cells that are larger than the site](plays/the-value-is-exact-but-the-cell-is-bigger-than-the-site.md), from [issue 45](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/45).
 
 **News on Telegram and LinkedIn.** A short message says what is new, with the problem and the link. The channel is [Gistipster](https://t.me/geodashboard).
 

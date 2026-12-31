@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2027-01-01: The value is exact, but the cell is bigger than the site
+
+**In one line:** A flat playground has a slope of 23.369787%, because one cell of the raster is 100 metres wide and the playground is 17.
+
+1. **The problem.** You click on a raster to read the height or the slope of a small site. The number has many decimals, and it describes the ground around the site too.
+2. **What we did not expect.** More cells do not always help. With cells of 100 metres the slope of a large site is about 7 points too low, and a mean of many cells keeps the error.
+   Our first table said the opposite, because it put small and large cells together. A separate reader, an agent that did not know the play, found it.
+   Our own test data were wrong too: GDAL had made the large cells from a reduced copy inside the file, with no warning.
+3. **The result.** A snippet that counts how many cells are completely inside each site, and says what you can write for a height and for a slope. Sometimes the answer is "not known".
+4. **Still open.** We made the large cells ourselves, from a real model with cells of 2 metres. We did not try a product that has large cells from its publisher, and we tried only height and slope.
+
+**Links:** [play](plays/the-value-is-exact-but-the-cell-is-bigger-than-the-site.md),
+[how we tested](trials/the-value-is-exact-but-the-cell-is-bigger-than-the-site.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/45).
+
 ## 2026-12-31: The points are all there, but some are in the ocean
 
 **In one line:** An empty cell became a zero before the table came to you. The count is right, and some of your points are in the ocean, in France or in Gabon.
