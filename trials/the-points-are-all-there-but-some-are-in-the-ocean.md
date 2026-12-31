@@ -89,6 +89,8 @@ Data: bus stops of Bologna, as they were on 30 December 2026, © OpenStreetMap c
 
 ## Make the data again
 
+The [exercise](https://huggingface.co/datasets/pjhooker/the-points-are-all-there-but-some-are-in-the-ocean) has another table, with invented sensors in London. It is ready to download, on Hugging Face.
+
 This repo has no data files. The bus stops come from one address. Paste it in a browser, on one line, and save the answer as `stops.txt`:
 
 ```text

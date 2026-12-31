@@ -53,6 +53,9 @@ This play does not find the right position. It tells you which records have none
 
 Do not write an empty value over the zeros in the first table. If you were wrong for one record, nobody can see it any more.
 
+Do you want to try it first? There is a small [exercise](https://huggingface.co/datasets/pjhooker/the-points-are-all-there-but-some-are-in-the-ocean) with an invented table of 60 sensors in London, and the answers. You do not need it to use the play.
+It is on Hugging Face, a site for data and models. You can download it without an account.
+
 ## Snippet
 
 It reads one layer of points that is open in QGIS. It writes nothing and deletes nothing. It changes only the selection. It uses the network only if the layer is on a server.
