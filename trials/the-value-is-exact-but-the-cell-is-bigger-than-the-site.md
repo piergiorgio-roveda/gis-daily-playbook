@@ -91,6 +91,8 @@ Data: swissALTI3D 2021, Federal Office of Topography swisstopo, [free with the s
 
 ## Make the data again
 
+The [exercise](https://www.kaggle.com/code/pjhooker/how-many-cells-does-a-site-need) on Kaggle uses the same heights, with cells of 2 metres in one text file.
+
 This repo has no data files. The heights are four files of about 1 MB, from the [page of swissALTI3D](https://www.swisstopo.admin.ch/en/height-model-swissalti3d). Put them in one folder:
 
 ```text

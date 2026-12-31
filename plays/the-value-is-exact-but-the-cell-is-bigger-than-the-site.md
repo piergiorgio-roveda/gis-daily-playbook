@@ -52,6 +52,9 @@ This play does not make a finer raster. It does not say if the raster is right.
    Height of the football pitch: 596.3 metres on average, from 595.9 to 596.8. The model has cells of 25 metres, and few of them are inside the pitch.
    ```
 
+Do you know some Python? There is an [exercise](https://www.kaggle.com/code/pjhooker/how-many-cells-does-a-site-need) with the same hills. It asks how many cells a site needs, and why a table can deceive. You do not need it to use the play.
+It is on Kaggle, a site for data and code. You can read it without an account.
+
 ## Snippet
 
 It reads one raster and one layer of polygons that are open in QGIS. It writes nothing and changes nothing. It uses the network only if a layer is on a server.
