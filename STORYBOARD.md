@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2026-12-31: The points are all there, but some are in the ocean
+
+**In one line:** An empty cell became a zero before the table came to you. The count is right, and some of your points are in the ocean, in France or in Gabon.
+
+1. **The problem.** You open a table with coordinates, and the layer has as many points as the table has rows. Nothing tells you that some of them are at 0,0.
+2. **What we did not expect.** We thought that QGIS made the zero. It does not: the zero is already in the file, for example because a sheet took an empty cell from another sheet.
+   With only one zero the point can be on land, and it looks like a real place.
+   Our first snippet missed a zero that somebody had rounded, and it called wrong a good point near Greenwich. Two separate readers, agents that did not know the play, found these errors and an instruction that was wrong.
+3. **The result.** A snippet that lists each zero, compares it with the other points, and selects the ones that are very probably wrong. The steps keep these records apart, and say how many have no position.
+4. **Still open.** We did not find a public table with this error. The snippet does not see a zero that was born in metres, if the layer is now in degrees.
+
+**Links:** [play](plays/the-points-are-all-there-but-some-are-in-the-ocean.md),
+[how we tested](trials/the-points-are-all-there-but-some-are-in-the-ocean.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/43).
+
 ## 2026-12-31: The circle says near, but the walk is long
 
 **In one line:** Around one bus stop of Bologna, 714 buildings are in the circle of 500 metres, and 254 are within 500 metres on foot.
