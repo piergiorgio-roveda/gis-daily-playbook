@@ -11,7 +11,7 @@ What comes next is in the [roadmap](ROADMAP.md).
 
 1. **The problem.** You draw a circle around a stop, a school or a park, and you write what is "within 500 metres". People walk along the streets, and the circle goes over rails and rivers.
 2. **What we did not expect.** The rails are only a part of it. In an invented town with a perfect grid and no obstacle, a third of the homes in the circle are too far on foot.
-   The tools of QGIS found no way for 927 buildings, because the footpath of a stop is not joined to the other roads. They gave no warning. Our first snippet had the same fault with streets that cross without a common point: a separate reader, an agent that did not know the play, found it.
+   The tools of QGIS found no way for 927 buildings, because the platform of a stop is not joined to the roads. They gave no warning. Our first snippet had the same fault with streets that cross without a common point: a separate reader, an agent that did not know the play, found it.
 3. **The result.** A snippet that measures the walk to each building and shows where the roads are not joined. The play gives a range next to the number, and a rule to compare two places.
 4. **Still open.** Nobody walked there. A passage can be missing in the map, and only a person in the place can tell.
 

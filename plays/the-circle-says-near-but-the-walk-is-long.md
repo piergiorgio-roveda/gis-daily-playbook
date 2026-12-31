@@ -2,7 +2,7 @@
 title: "The circle says near, but the walk is long"
 description: "Find which buildings are within a distance on foot, along the roads, and which ones only the circle has."
 slug: the-circle-says-near-but-the-walk-is-long
-version: 1
+version: 2
 ---
 
 # The circle says near, but the walk is long
@@ -61,6 +61,10 @@ This play counts buildings, not people. It does not know slopes, traffic lights,
    With an error of 10% in the distance, the number is between 247 and 413.
    Measured along the roads and the paths of OpenStreetMap, 30 December 2026. Nobody checked the walks in the real place.
    ```
+
+Do you want to use a smaller circle in place of the walk? We tried it with 67 bus stops, in a [notebook](https://www.kaggle.com/code/pjhooker/within-500-metres-the-circle-and-the-walk) for Python.
+In that area, a circle of about 370 metres gives a much better count than the one of 500 metres. But it does not tell you which buildings: for each 100 that are really near, 26 are wrong. Do not use the 370 metres in another town.
+You do not need the notebook for this play. It is on Kaggle, a site for data and notebooks, and you can read it without an account.
 
 ### Data for a try
 

@@ -82,7 +82,9 @@ Data: roads, rails and buildings of Bologna, as they were on 30 December 2026, Â
 
 ## Make the data again
 
-This repo has no data files. The data of Bologna come from one address, about 8 MB. Paste it in a browser, on one line, and save the answer as `area.osm`:
+This repo has no data files. A [notebook](https://www.kaggle.com/code/pjhooker/within-500-metres-the-circle-and-the-walk) on Kaggle uses the same data of Bologna for another question: can a smaller circle take the place of the walk?
+
+The data of Bologna come from one address, about 8 MB. Paste it in a browser, on one line, and save the answer as `area.osm`:
 
 ```text
 https://overpass-api.de/api/interpreter?data=[out:xml][timeout:120][date:"2026-12-30T00:00:00Z"][bbox:44.4970,11.3306,44.5148,11.3554];(way["highway"];way["railway"];way["waterway"];way["barrier"];way["building"];relation["building"];node["highway"="bus_stop"];);(._;>;);out;
