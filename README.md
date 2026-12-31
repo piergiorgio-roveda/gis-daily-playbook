@@ -23,6 +23,7 @@ who receives it finds the problem. These plays help you find it first.
 | compared a few places with a very large file | Does QGIS need seconds or an hour? | [One small area, and QGIS reads the whole file](plays/one-small-area-and-qgis-reads-the-whole-file.md) |
 | found that a site touches no constraint | Did someone study that land? | [No overlap does not mean no constraint](plays/no-overlap-does-not-mean-no-constraint.md) |
 | counted the people in a circle or a zone | Did the line cut the people too? | [The map stops at the circle, but the count does not](plays/the-map-stops-at-the-circle-but-the-count-does-not.md) |
+| drawn a circle to say what is near | Is it near on foot too? | [The circle says near, but the walk is long](plays/the-circle-says-near-but-the-walk-is-long.md) |
 | colored a map by a number | Do the colors say what the data say? | [Same data, two maps, and each one tells another story](plays/same-data-two-maps-and-each-one-tells-another-story.md) |
 | calculated areas or densities | Is this number real? | [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md) |
 | decided to publish a project | Is there a password inside? | [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md) |
