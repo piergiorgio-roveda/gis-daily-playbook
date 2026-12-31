@@ -16,6 +16,7 @@ who receives it finds the problem. These plays help you find it first.
 | received a request for a map | Which choices are hidden in it? | [The map is right, but it answers another question](plays/the-map-is-right-but-it-answers-another-question.md) |
 | converted or reprojected a layer | Is each shape still on the right record? | [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md) |
 | joined a table to a layer | Why are some records empty? | [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md) |
+| opened a table with coordinates | Are all the points where they should be? | [The points are all there, but some are in the ocean](plays/the-points-are-all-there-but-some-are-in-the-ocean.md) |
 | exported to a Shapefile | Did the table change? | [The Shapefile export runs, but the table changed](plays/the-shapefile-export-runs-but-the-table-changed.md) |
 | prepared a file for someone else | Can they do their job with it? | [The file opens, but it is wrong for the next job](plays/the-file-opens-but-it-is-wrong-for-the-next-job.md) |
 | received a layer that is near its place, but not on it | Is the label of the CRS wrong? | [The layer is in the right city, but 200 metres away](plays/the-layer-is-in-the-right-city-but-200-metres-away.md) |
