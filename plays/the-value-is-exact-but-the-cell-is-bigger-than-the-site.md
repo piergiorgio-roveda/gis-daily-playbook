@@ -2,7 +2,7 @@
 title: "The value is exact, but the cell is bigger than the site"
 description: "Compare the cell of a raster with your site, look at the ground around it, and write the value with its cell."
 slug: the-value-is-exact-but-the-cell-is-bigger-than-the-site
-version: 1
+version: 2
 ---
 
 # The value is exact, but the cell is bigger than the site
@@ -223,7 +223,7 @@ This check counts the cells. It does not tell you if the value is right for your
 ## Tested with
 
 - Tools: QGIS 3.44.10 and 4.2.3 on Windows 11, with the snippet and the tools in their Python. We did not follow the menus of the windows by hand.
-- Data: swissALTI3D 2021 with cells of 2 metres, 2 x 2 km in Lavaux, Federal Office of Topography swisstopo. We made the larger cells: they are the mean of the small ones.
+- Data: swissALTI3D 2021 with cells of 2 metres, 2 x 2 km in Lavaux, Federal Office of Topography swisstopo, [free with the source](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices). We made the larger cells: they are the mean of the small ones.
 - The sites are pitches, playgrounds, car parks and swimming pools, as they were on 30 December 2026, © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 - An invented hill with a terrace, a bank and a hole, where the right answer is known.
 - Not tested: a model that has large cells from its publisher, a raster of noise, heat or rain, Linux and macOS.
