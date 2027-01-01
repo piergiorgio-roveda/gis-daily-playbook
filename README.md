@@ -28,6 +28,7 @@ who receives it finds the problem. These plays help you find it first.
 | drawn a circle to say what is near | Is it near on foot too? | [The circle says near, but the walk is long](plays/the-circle-says-near-but-the-walk-is-long.md) |
 | colored a map by a number | Do the colors say what the data say? | [Same data, two maps, and each one tells another story](plays/same-data-two-maps-and-each-one-tells-another-story.md) |
 | calculated areas or densities | Is this number real? | [The area looks right, but it is almost double](plays/the-area-looks-right-but-it-is-almost-double.md) |
+| made an online map from a table | What can a stranger download from it? | [The online map hides a column, but anyone can download it](plays/the-online-map-hides-a-column-but-anyone-can-download-it.md) |
 | decided to publish a project | Is there a password inside? | [Before you make a GIS repo public](plays/before-you-make-a-gis-repo-public.md) |
 | received your project back from an agent or a colleague | What else did they change? | [The agent says done, but what did it change?](plays/the-agent-says-done-but-what-did-it-change.md) |
 | stopped work with an agent | Will it know where to start tomorrow? | [A plan your agent can resume tomorrow](plays/a-plan-your-agent-can-resume-tomorrow.md) |
