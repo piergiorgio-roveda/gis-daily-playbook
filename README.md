@@ -44,7 +44,7 @@ You can look for a card by area or by theme. The data stay with their publisher.
 ## GIS software
 
 Do you have to choose a program? Each [software card](software/README.md) says what you need before you start, and what happened when we tried it.
-We count the facts and give no marks. The first card is on [MapLibre GL JS](software/maplibre-gl-js.md), for maps inside your own web page.
+We count the facts and give no marks. There are two cards: [MapLibre GL JS](software/maplibre-gl-js.md), for maps inside your own web page, and [QuickMapServices](software/quickmapservices.md), for background maps in QGIS.
 
 ## Nothing to install
 
