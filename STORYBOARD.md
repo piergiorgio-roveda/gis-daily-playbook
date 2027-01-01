@@ -5,6 +5,22 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2027-01-01: The online map hides a column, but anyone can download it
+
+**In one line:** A click on our map showed only the name of each garden. A stranger downloaded 20 phone numbers from it, because the map has the whole table.
+
+1. **The problem.** You load a table in an online map and share the link. The popup shows only the name, so the map looks clean. But everybody who opens it can download all the columns.
+2. **What we did not expect.** We hid nothing: on uMap the popup shows only the name from the start, so the author has no reason to think of the other columns.
+   Our first advice was wrong too. We said to delete the column with the notes, and one note said "Asked us not to share the address". The note disappeared, and the place went on the map.
+   A separate reader, an agent that did not know the play, found it. Then we made the same mistake again in our clean table.
+3. **The result.** Steps to publish a clean map, and steps for a map that is already online. A check that you do in your browser, as a stranger, and a snippet that lists everything in the backup of your map.
+   There is also a small invented map where you can try it first.
+4. **Still open.** We tried one site, uMap, with an account. Other sites have other buttons. We do not know who has already downloaded the data of a map.
+
+**Links:** [play](plays/the-online-map-hides-a-column-but-anyone-can-download-it.md),
+[how we tested](trials/the-online-map-hides-a-column-but-anyone-can-download-it.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/49).
+
 ## 2027-01-01: The value is exact, but the cell is bigger than the site
 
 **In one line:** A flat playground has a slope of 23.369787%, because one cell of the raster is 100 metres wide and the playground is 17.
