@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2027-01-01: The card of QuickMapServices
+
+**In one line:** One click puts a map under your data. On the page its letters were half as large as on our screen, and its credit was not there.
+
+1. **The problem.** You choose a background map on the screen, and you deliver a page. Nothing tells you that the page has another drawing, or that the owner of the map asks for a credit.
+2. **What we did not expect.** We counted the maps with a credit, and we were wrong two times: 63, then 33. They are 23 of 65. A separate reader, an agent that did not know the card, found the first error.
+   We also closed the internet and the map was still there. It was not true: QGIS had kept it in its memory.
+   And one map stayed out. The rules of openstreetmap.org do not allow a program that moves the map by itself, and our trial is one.
+3. **The result.** A card with facts, a small trial in Vienna, and the line that writes the credit on the page. It works only for the maps that have one.
+4. **Still open.** We tried 3 maps of 65, and no real printer. A map on a server can change tomorrow.
+
+**Links:** [card](software/quickmapservices.md),
+[how we checked](trials/software-quickmapservices.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/53).
+
 ## 2027-01-01: The first card of a GIS program
 
 **In one line:** Our old review said that a program had 10 changes in 90 days. They were 275, and the review did not say what happens when you use it.

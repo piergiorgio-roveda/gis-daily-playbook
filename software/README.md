@@ -8,6 +8,7 @@ There is no mark and no ranking. We write what we checked, and you decide.
 | You want to... | Program | Kind | What to know first |
 |---|---|---|---|
 | put a map in your own web page | [MapLibre GL JS](maplibre-gl-js.md) | web map | Somebody must write code, and the background map is not included |
+| put a background map under your data in QGIS | [QuickMapServices](quickmapservices.md) | plugin | The page is not the same as the screen, and you must write the credit |
 
 More programs come with the next cards. Which one did you have to choose?
 [Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose) and name the program and your job.
@@ -22,6 +23,6 @@ More programs come with the next cards. Which one did you have to choose?
 - `checked` at the top is the day when we counted and tried. A program changes: look at the date first.
 
 Each card has a version number. It goes up by one at every published change.
-The checks, with the ones that failed: [MapLibre GL JS](../trials/software-maplibre-gl-js.md).
+The checks, with the ones that failed: [MapLibre GL JS](../trials/software-maplibre-gl-js.md), [QuickMapServices](../trials/software-quickmapservices.md).
 
 Do you work on one of these programs, and something is wrong? [Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose), and we correct it.
