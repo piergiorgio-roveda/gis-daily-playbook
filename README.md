@@ -41,6 +41,11 @@ Do you need data to start from? Each [data card](geodata/README.md) says what is
 We open the file and count: what is good, what is missing, and which license it has.
 You can look for a card by area or by theme. The data stay with their publisher.
 
+## GIS software
+
+Do you have to choose a program? Each [software card](software/README.md) says what you need before you start, and what happened when we tried it.
+We count the facts and give no marks. The first card is on [MapLibre GL JS](software/maplibre-gl-js.md), for maps inside your own web page.
+
 ## Nothing to install
 
 No plugins, no hooks, no scripts that run on their own. Code lives inside

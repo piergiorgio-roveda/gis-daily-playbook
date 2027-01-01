@@ -9,6 +9,8 @@ No step is open. The next one can start from your problem: [open an issue](https
 
 ## Done
 
+**Cards of GIS software.** The [first one](software/README.md) is on [MapLibre GL JS](software/maplibre-gl-js.md), for maps in a web page, from [issue 51](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/51).
+
 **Cards of open geodata.** The [first four](geodata/README.md), for buildings and administrative boundaries, from [issue 15](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/15).
 The first one for Europe, on [healthcare services](geodata/europe/eurostat-healthcare-services.md), from [issue 17](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/17).
 
@@ -46,6 +48,7 @@ An idea becomes a step only after an issue and a decision.
 
 - Names with strange characters: why `Västerbotten` becomes `VÃ¤sterbotten`, and how to bring it back.
 - More data cards: land use, roads and water, and more of Europe.
+- More software cards: programs that publish maps from a server, and plugins of QGIS.
 - Keep the workshop out of the product: how to separate a public repo from the private notes behind it.
 
 Your idea is missing? [Open an issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/new/choose).

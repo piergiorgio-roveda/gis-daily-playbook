@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2027-01-01: The first card of a GIS program
+
+**In one line:** Our old review said that a program had 10 changes in 90 days. They were 275, and the review did not say what happens when you use it.
+
+1. **The problem.** You must choose a program, and you look at its stars and its last change. They do not say what you need before you start, or what your visitors will see.
+2. **What we did not expect.** The wrong number was ours: we had asked for the last ten changes, and had counted ten.
+   Then we wrote that an empty map gave no error. A separate reader, an agent that did not know the card, found the message in a place where we had not looked.
+   The same reader helped an invented manager, who asked for the price and the security. Our draft said nothing about the two.
+3. **The result.** A new section with one card, on MapLibre GL JS. It has facts with a date and a link, a small trial, and questions in place of a mark.
+4. **Still open.** One program is not a comparison. We did not try a real phone, a background map with streets, or a large file, and we do not check if a program is secure.
+
+**Links:** [card](software/maplibre-gl-js.md),
+[how we checked](trials/software-maplibre-gl-js.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/51).
+
 ## 2027-01-01: The online map hides a column, but anyone can download it
 
 **In one line:** A click on our map showed only the name of each garden. A stranger downloaded 20 phone numbers from it, because the map has the whole table.
