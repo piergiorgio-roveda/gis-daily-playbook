@@ -2,7 +2,7 @@
 title: "The layer is in the right city, but 200 metres away"
 description: "Find the CRS that a layer really has with three measured points, correct its label, and check what is left."
 slug: the-layer-is-in-the-right-city-but-200-metres-away
-version: 1
+version: 2
 ---
 
 # The layer is in the right city, but 200 metres away
@@ -39,6 +39,9 @@ You do not need it if the layer is in another country or in the sea. There the n
 13. Write in the notes of the new file which CRS you found, how, and how many metres are left.
 
 This play finds one wrong label for a whole layer. It does not correct a layer that is turned or stretched, or a layer that someone has moved by hand.
+
+Do you want to try it first? There is an [exercise](https://huggingface.co/datasets/pjhooker/the-layer-is-in-the-right-city-but-200-metres-away) with five layers of the same buildings in Madrid. You find which ones are in the wrong place, which ones another CRS can correct, and then you read the answers. You do not need it to use the play.
+It is on Hugging Face, a site for data and models. You can download it without an account.
 
 ## Snippet
 

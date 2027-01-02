@@ -94,10 +94,12 @@ Data: Overture Maps buildings, release 2026-12-16.0, and OpenStreetMap, 2026-12-
 
 ## Make the data again
 
-This repo has no data files. The two sources give the data of the area from 9.178 to 9.203 east and from 45.456 to 45.474 north.
+This repo has no data files. There are five layers ready to download in the [exercise](https://huggingface.co/datasets/pjhooker/the-layer-is-in-the-right-city-but-200-metres-away), on Hugging Face. They are of Madrid, and the example of the play is in Milan.
+
+The two sources give the data of the area from 9.178 to 9.203 east and from 45.456 to 45.474 north.
 
 **Overture Maps**, release `2026-12-16.0`. This code reads the part of one file on the server, and writes the 2,709 buildings that are completely inside the area. It uses the network, for some MB.
-It needs Python with GeoPandas and PyArrow. The PyArrow that comes with QGIS for Windows cannot read from that server, so use another Python. Old releases do not stay online for ever.
+It needs Python with GeoPandas and PyArrow. The PyArrow that comes with QGIS for Windows cannot read from that server, so use another Python. Old releases do not stay online for ever: on 2 January 2027 this one was not there any more.
 
 ```python
 import geopandas as gpd
