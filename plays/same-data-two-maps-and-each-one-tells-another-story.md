@@ -2,7 +2,7 @@
 title: "Same data, two maps, and each one tells another story"
 description: "See how many places change color when the groups are made in another way, choose limits that mean something, and write them on the map."
 slug: same-data-two-maps-and-each-one-tells-another-story
-version: 1
+version: 2
 ---
 
 # Same data, two maps, and each one tells another story
@@ -64,6 +64,9 @@ It does not tell you which map is the best one. It tells you how much of the sto
    ```
 
 8. Follow "How to check".
+
+Do you know some Python? There is an [exercise](https://www.kaggle.com/code/pjhooker/one-table-three-maps-which-towns-change-color) with the same 330 towns. It counts how many change color when the groups are made in another way, and looks for the cause. You do not need it to use the play.
+It is on Kaggle, a site for data and code. You can read it without an account.
 
 ## Snippet
 

@@ -87,7 +87,9 @@ Data: the `countries` layer of the world map that comes with QGIS, from Natural 
 
 ## Make the data again
 
-This repo has no data files. The world map comes with QGIS. It is the file `resources/data/world_map.gpkg`, in the folder that `QgsApplication.pkgDataPath()` gives in the Python Console.
+This repo has no data files. There is a smaller set ready to download in the [exercise](https://huggingface.co/datasets/pjhooker/the-row-count-is-right-the-geometry-is-wrong), on Hugging Face: one layer and eight copies. The code here makes the files of the example.
+
+The world map comes with QGIS. It is the file `resources/data/world_map.gpkg`, in the folder that `QgsApplication.pkgDataPath()` gives in the Python Console.
 
 This code makes the source, a good copy and six damaged ones. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
 

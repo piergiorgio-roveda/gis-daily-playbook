@@ -2,7 +2,7 @@
 title: "The row count is right, the geometry is wrong"
 description: "Compare a layer with its copy, record by record, and find geometries that are empty, moved, cut or on the wrong record."
 slug: the-row-count-is-right-the-geometry-is-wrong
-version: 1
+version: 2
 ---
 
 # The row count is right, the geometry is wrong
@@ -36,6 +36,9 @@ You do not need it if the geometry had to change, as in a clip or a dissolve: th
 
 This play does not repair geometries, and it does not tell you if the source was right.
 Without a common key it cannot compare single records.
+
+Do you want to try it first? There is an [exercise](https://huggingface.co/datasets/pjhooker/the-row-count-is-right-the-geometry-is-wrong) with one layer and eight copies, all with the same number of records. You find the damaged ones, and then you read the answers. You do not need it to use the play.
+It is on Hugging Face, a site for data and models. You can download it without an account.
 
 ## Snippet
 
