@@ -76,7 +76,9 @@ Data: the `countries` layer of the world map that comes with QGIS, from Natural 
 
 ## Make the data again
 
-This repo has no data files. The world map comes with QGIS. It is the file `resources/data/world_map.gpkg`, in the folder that `QgsApplication.pkgDataPath()` gives in the Python Console.
+This repo has no data files. There are simplified borders of 237 countries and territories ready to download in the [exercise](https://www.kaggle.com/code/pjhooker/the-web-map-makes-countries-larger-by-how-much), on Kaggle. The code here makes the files of the example.
+
+The world map comes with QGIS. It is the file `resources/data/world_map.gpkg`, in the folder that `QgsApplication.pkgDataPath()` gives in the Python Console.
 
 This code writes the countries with a right area and with a wrong one, two times, and the parcel of point 3. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
 

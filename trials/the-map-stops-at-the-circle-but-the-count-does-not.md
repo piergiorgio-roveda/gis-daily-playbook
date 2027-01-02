@@ -85,7 +85,9 @@ Data: the census areas of 2021 from [ISTAT](https://www.istat.it/notizia/basi-te
 
 ## Make the data again
 
-This repo has no data files. The example needs one download: the census areas of Emilia-Romagna, [41 MB](https://www.istat.it/storage/cartografia/basi_territoriali/2021/R08_21.zip), file of 15 April 2025. Extract it, and open `SHP/R08_21_WGS84.shp` in QGIS.
+This repo has no data files. The census areas near three places are ready to download in the [exercise](https://www.kaggle.com/code/pjhooker/how-many-people-live-near-the-station), on Kaggle. The code here makes the files of the example again.
+
+The example needs one download: the census areas of Emilia-Romagna, [41 MB](https://www.istat.it/storage/cartografia/basi_territoriali/2021/R08_21.zip), file of 15 April 2025. Extract it, and open `SHP/R08_21_WGS84.shp` in QGIS.
 
 This code makes the circles of the example, the invented town and the two circles of section 3. It needs Python with GeoPandas. QGIS for Windows brings it, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
 

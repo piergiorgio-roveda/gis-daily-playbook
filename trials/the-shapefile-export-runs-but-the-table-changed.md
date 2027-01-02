@@ -31,7 +31,7 @@ Step 8 of the play also asks you to read the message of the export.
 
 ## 2. Thirty wrong codes, and the check by hand said that all was right
 
-60 records have a code with 16 digits. A Shapefile keeps it as a decimal number, and the last digit can change.
+60 records have a code with 16 digits. The digits are in the Shapefile, but QGIS reads them as a decimal number, and the last one can change.
 Our first "How to check" counted the different codes. After the export they are still 60:
 
 | | Original | Shapefile |
@@ -76,7 +76,9 @@ Data: all the values are invented.
 
 ## Make the data again
 
-This repo has no data files. This code makes the tables of points 1, 2 and 3. It needs Python with GeoPandas and PyArrow. QGIS for Windows brings them, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
+This repo has no data files. There are a layer and two Shapefiles ready to download in the [exercise](https://huggingface.co/datasets/pjhooker/the-shapefile-export-runs-but-the-table-changed), on Hugging Face. They are other data, invented for the exercise.
+
+This code makes the tables of points 1, 2 and 3. It needs Python with GeoPandas and PyArrow. QGIS for Windows brings them, so you can use the editor of its Python Console. It writes new files in `FOLDER` and does not use the network.
 
 ```python
 from datetime import date, datetime

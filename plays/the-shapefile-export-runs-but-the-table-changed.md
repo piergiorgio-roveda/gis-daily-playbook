@@ -2,7 +2,7 @@
 title: "The Shapefile export runs, but the table changed"
 description: "See which fields a Shapefile will change, prepare them before the export, and compare every value after it."
 slug: the-shapefile-export-runs-but-the-table-changed
-version: 1
+version: 2
 ---
 
 # The Shapefile export runs, but the table changed
@@ -43,6 +43,9 @@ If you received a Shapefile and also have the original, do only steps 2, 6 and 1
 11. Deliver all the files of the Shapefile, the CSV file and the list of the old and new names. Add a line that says what is different.
 
 This play compares the table, not the shapes. For the shapes, use the play [The row count is right, the geometry is wrong](the-row-count-is-right-the-geometry-is-wrong.md).
+
+Do you want to try it first? There is an [exercise](https://huggingface.co/datasets/pjhooker/the-shapefile-export-runs-but-the-table-changed) with a layer of 80 invented playgrounds and two Shapefiles made from it. You find what changed in each one, and then you read the answers. You do not need it to use the play.
+It is on Hugging Face, a site for data and models. You can download it without an account.
 
 ## Snippet
 
@@ -232,7 +235,7 @@ else:
 - **NAME.** The name is cut. `inspected_at` becomes `inspected_`. A program that looks for the old name does not find it.
 - **"a time becomes a text".** The Shapefile has a type for dates, but not for times. A filter by date can give wrong records on that text, with no error.
 - **"the time zone is lost".** `23:30` in Rome and `23:30` in London become the same text. Write the zone in the delivery, or move all the times to one zone first.
-- **"a number with too many digits".** Only about 16 digits are safe. In our test 240 different codes became 121. A code is not a number: make it a text.
+- **"a number with too many digits".** The digits are in the file, but QGIS reads a field with room for more than 18 digits as a decimal number. Then only the first 15 digits are always right. In our test 240 different codes became 121. A code is not a number: make it a text.
 - **"a decimal loses its last digits".** The field declares fewer decimals than the value has, or the value is very small or very large. If the lost digits do not matter for you, accept the line.
 - **"longer than 254 bytes".** The end of the text is lost. With accents or other alphabets the limit comes sooner, because each letter counts 2 or more.
 - **"an empty text becomes NULL".** NULL means "no value". A filter such as `"notes" = ''` finds nothing.
