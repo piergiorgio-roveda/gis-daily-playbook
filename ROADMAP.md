@@ -29,7 +29,8 @@ The first one for Europe, on [healthcare services](geodata/europe/eurostat-healt
 [the walk behind a circle](plays/the-circle-says-near-but-the-walk-is-long.md), from [issue 39](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/39),
 [the points at 0,0](plays/the-points-are-all-there-but-some-are-in-the-ocean.md), from [issue 43](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/43),
 [cells that are larger than the site](plays/the-value-is-exact-but-the-cell-is-bigger-than-the-site.md), from [issue 45](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/45),
-and [hidden columns in an online map](plays/the-online-map-hides-a-column-but-anyone-can-download-it.md), from [issue 49](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/49).
+[hidden columns in an online map](plays/the-online-map-hides-a-column-but-anyone-can-download-it.md), from [issue 49](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/49),
+and [an old list of shops](plays/the-list-is-two-years-old-and-some-shops-are-gone.md), from [issue 55](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/55).
 
 **News on Telegram and LinkedIn.** A short message says what is new, with the problem and the link. The channel is [Gistipster](https://t.me/geodashboard).
 

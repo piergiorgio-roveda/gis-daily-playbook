@@ -17,6 +17,7 @@ who receives it finds the problem. These plays help you find it first.
 | converted or reprojected a layer | Is each shape still on the right record? | [The row count is right, the geometry is wrong](plays/the-row-count-is-right-the-geometry-is-wrong.md) |
 | joined a table to a layer | Why are some records empty? | [The join runs, but some records stay empty](plays/the-join-runs-but-some-records-stay-empty.md) |
 | opened a table with coordinates | Are all the points where they should be? | [The points are all there, but some are in the ocean](plays/the-points-are-all-there-but-some-are-in-the-ocean.md) |
+| found a list of places that somebody saved years ago | Which ones do you check first? | [The list is two years old, and some shops are gone](plays/the-list-is-two-years-old-and-some-shops-are-gone.md) |
 | read a value for a small site from a raster | Is the cell larger than the site? | [The value is exact, but the cell is bigger than the site](plays/the-value-is-exact-but-the-cell-is-bigger-than-the-site.md) |
 | exported to a Shapefile | Did the table change? | [The Shapefile export runs, but the table changed](plays/the-shapefile-export-runs-but-the-table-changed.md) |
 | prepared a file for someone else | Can they do their job with it? | [The file opens, but it is wrong for the next job](plays/the-file-opens-but-it-is-wrong-for-the-next-job.md) |

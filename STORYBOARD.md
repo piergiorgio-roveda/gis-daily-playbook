@@ -5,6 +5,21 @@ Each story has the same four scenes: the problem, what we did not expect, the re
 
 What comes next is in the [roadmap](ROADMAP.md).
 
+## 2027-01-02: The list is two years old, and some shops are gone
+
+**In one line:** In two years few shops of our list were gone. For many others nobody had changed anything on the map, so nobody can say if they are still there.
+
+1. **The problem.** You use again a list of shops that you saved for another job. All the points are on the map, and nothing says that the list is old.
+2. **What we did not expect.** In the centre of Turin only 61 of 648 shops were different. It was not good news: nobody had changed anything for 374 of the others.
+   We were wrong two times. We wrote, also in our public issue, that some shops had been drawn again. A separate reader, an agent that did not know the play, found that most of them were two times in the old list.
+   And we wrote that OpenStreetMap cannot say that a shop has closed. It can.
+3. **The result.** A snippet for QGIS that writes one word next to each shop, from "marked as closed" to "checked since", so you know where to start. An exercise shows why the answer is a range, and not one number.
+4. **Still open.** We did not call the shops, and we did not go there. We did not try a list that comes from another source.
+
+**Links:** [play](plays/the-list-is-two-years-old-and-some-shops-are-gone.md),
+[how we tested](trials/the-list-is-two-years-old-and-some-shops-are-gone.md),
+[issue](https://github.com/piergiorgio-roveda/gis-daily-playbook/issues/55).
+
 ## 2027-01-01: The card of QuickMapServices
 
 **In one line:** One click puts a map under your data. On the page its letters were half as large as on our screen, and its credit was not there.
