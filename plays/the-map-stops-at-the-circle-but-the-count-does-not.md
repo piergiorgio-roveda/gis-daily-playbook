@@ -2,7 +2,7 @@
 title: "The map stops at the circle, but the count does not"
 description: "Count the people in a zone that cuts the census areas: an estimate, with the lowest and the highest number that are possible."
 slug: the-map-stops-at-the-circle-but-the-count-does-not
-version: 1
+version: 2
 ---
 
 # The map stops at the circle, but the count does not
@@ -56,6 +56,9 @@ It does not tell you where people live inside an area. It tells you how much thi
    ```
 
 9. Follow "How to check".
+
+Do you know some Python? There is an [exercise](https://www.kaggle.com/code/pjhooker/how-many-people-live-near-the-station) with the census areas near three places. One is the station of the example. It looks for how large a circle must be before you can trust the estimate. You do not need it to use the play.
+It is on Kaggle, a site for data and code. You can read it without an account.
 
 ## Snippet
 

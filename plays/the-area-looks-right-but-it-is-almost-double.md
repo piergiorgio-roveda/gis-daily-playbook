@@ -2,7 +2,7 @@
 title: "The area looks right, but it is almost double"
 description: "Find the areas that were calculated in the wrong CRS, see which method gave them, and calculate them again."
 slug: the-area-looks-right-but-it-is-almost-double
-version: 2
+version: 3
 ---
 
 # The area looks right, but it is almost double
@@ -37,6 +37,9 @@ You do not need it if a law or a contract says which CRS to use for the area. Us
 12. When you deliver the data, write the CRS, the method and the unit.
 
 This play does not repair shapes. It does not replace a cadastral or a surveyed area, and it does not add the slope of the ground.
+
+Do you know some Python? There is an [exercise](https://www.kaggle.com/code/pjhooker/the-web-map-makes-countries-larger-by-how-much) with the borders of 237 countries and territories. It shows how much larger the web map makes each one, and from which latitude it matters. You do not need it to use the play.
+It is on Kaggle, a site for data and code. You can read it without an account.
 
 ## Snippet
 
